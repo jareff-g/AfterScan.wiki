@@ -8,3 +8,5 @@ Actions performed by this tool on the captured frames are:
 * Video generation
 
 For the moment the tool has been tested only in Linux (Ubuntu) with Super-8 films. Further tests to validate those two use cases coming soon.
+
+[[Here|AfterScan UI description]] you can find a description of the UI elements.
