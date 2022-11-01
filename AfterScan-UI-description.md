@@ -19,3 +19,4 @@
   * Filename: A name for the video file can be stated here. If left empty, AfterScan will generate one, with a timestamp on it.
   * FPS: Specifies the frames per second of the original film (18 FPS usually for Super 8)
   * Video generation quality: Allows to decide whether we want to have the best quality, or a fast processing. By default, medium is selected.
+* Job list: This feature allows to aggregate several films so that the can be processed at once, unnatended. You can add the current settings to the job list by clicking on the 'Add job button'. Once you have your list completed, clickign on 'Process jobs' will start the batch processing.
