@@ -1,2 +1,0 @@
-# Stabilization meaning
-One of the major challenges of film scanners using a capstan mechanism, contrary to those using a sprocket wheel (usually built around a projector), is the correct positioning of each frame before it is scanned. 
