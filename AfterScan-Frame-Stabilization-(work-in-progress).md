@@ -12,19 +12,13 @@ However, due to the different circumstances of each capture, it can happen that 
 <img src="https://user-images.githubusercontent.com/98735354/202644350-85845568-1117-46a5-8766-1c945bceca33.png" height="300" />
 </p>
 
-4. Once you are happy with the selection, press the enter key: The generated template will be displayed. If it looks good (all black except the hole, or holes, in white), dismiss the template image by pressing any key. Otherwise (all image is black or white, or holes are not clearly visible), you can try again (after dismissing the template image by pressing any key) modifying the value of the stabilization threshold
+   - Detail of selection starting at frame edge:  <img align="center" src="https://user-images.githubusercontent.com/98735354/202649223-faded6aa-e042-42af-820f-baeefd3e61c9.png" height="300" />
 
-Good template: 
-<p align="center">
-   <img src="https://user-images.githubusercontent.com/98735354/202645509-c9f7325d-8daf-4cf5-9d99-7292fcce235c.png" height="200" />
-</p>
+4. Once you are happy with the selection, press the enter key: The generated template will be displayed. If it looks good (all black except the hole, or holes, in white), close the template image window by pressing any key; You can now proceed to crop the image. Otherwise (all image is black or white, or holes are not clearly visible), you can try again (after dismissing the template image by pressing any key) modifying the value of the stabilization threshold
 
-Bad templates:
-<p align="center">
-   <img src="https://user-images.githubusercontent.com/98735354/202645850-8d9e47c3-c6e3-4e9c-ad52-ea9450c13ba0.png" height="200" />
-   <img src="https://user-images.githubusercontent.com/98735354/202646088-f886538f-49c3-49f6-a920-bc26106a748b.png" height="200" />
-   <img src="https://user-images.githubusercontent.com/98735354/202647360-ca87a430-95d4-49dd-946b-8395079b1368.png" height="200" />
-</p>
+  - Good template: <img align="center" src="https://user-images.githubusercontent.com/98735354/202645509-c9f7325d-8daf-4cf5-9d99-7292fcce235c.png" height="200" />
+
+   - Bad templates: <img align="center" src="https://user-images.githubusercontent.com/98735354/202645850-8d9e47c3-c6e3-4e9c-ad52-ea9450c13ba0.png" height="200" /> <img align="center" src="https://user-images.githubusercontent.com/98735354/202646088-f886538f-49c3-49f6-a920-bc26106a748b.png" height="200" /> <img align="center" src="https://user-images.githubusercontent.com/98735354/202647360-ca87a430-95d4-49dd-946b-8395079b1368.png" height="200" />
 
 
 
