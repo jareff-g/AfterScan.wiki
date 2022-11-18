@@ -1,6 +1,11 @@
 # Stabilization method used by AfterScan
-In order to have all frames aligned so that a steady video can be generated from them, Afterscan shifts each frame so that the hole (holes, in case of Regular 8) falls in the same location. This is achieved via OpenCV template matching feature, using a default template for each film, Super 8 and Regular 8.
-However, due to the different circumstances of each capture, it can happen that the default templates do not work well in certain cases. To cover that case, AfterScan allows to create a customized template for each project, based in the actual scanned frames. The steps to use this feature are:
+In order to have all frames aligned so that a steady video can be generated from them, Afterscan shifts each frame so that the hole (holes, in case of Regular 8) falls in the same location. This is achieved via OpenCV template matching feature, using a default template for each film, Super 8 and Regular 8, which can be selected using the ad-hoc radio buttons:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/98735354/202651265-446dbd16-0fc7-4eec-a59a-04045687afc3.png" width="400" />
+</p>
+
+However, due to the different circumstances of each capture, it can happen that the default templates do not work well in certain cases. To cover that case, AfterScan allows to create a customized template for each project, based in the actual scanned frames. 
+# How to define a custom template
 1. In AfterScan, select a clean frame: Holes clearly visible, containing entire film frame:
 <p align="center">
 <img src="https://user-images.githubusercontent.com/98735354/202642174-1225d036-8f6e-4f8d-be05-6774bf892ef3.jpg" width="400" />
