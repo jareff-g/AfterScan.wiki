@@ -6,3 +6,6 @@
 <img align="center" src="https://user-images.githubusercontent.com/98735354/202653942-3b1523eb-946f-4d68-9ec9-0206cecd7f6e.png" width="500" />
 </p>
 4. Once you are OK with the selection, press the Enter key to confirm it. Now you can check the 'Crop' checkbox to tell AfterScan to produce cropped frames
+<p align="center">
+<img align="center" src="https://user-images.githubusercontent.com/98735354/202655510-2c625535-3a3a-4592-9f31-6961a799cfe5.png" width="500" />
+</p>
