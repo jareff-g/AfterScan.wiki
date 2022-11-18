@@ -1,6 +1,6 @@
 ### Description of the UI elements, and basic functionality
 <p align="center">
-<img src="https://user-images.githubusercontent.com/98735354/202670298-b8af8a7b-6bdb-4a03-b16b-aa3d59b18ad8.png" width="800" />
+<img src="https://user-images.githubusercontent.com/98735354/202670645-1311159b-229e-4a55-a3d7-3b71c1443da0.png" width="800" />
 </p>
 
 * Current Frame: Displays the sequential number of the frame being processed (number extracted from the filename also displayed, as 'global'). Slider allow to manually select a specific frame in case processing should start in a frame other then the first (selection can be fine-tuned with the keyboard arrow keys, just use the mouse to set the focus on the slider).
