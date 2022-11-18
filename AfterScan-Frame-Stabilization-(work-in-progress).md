@@ -1,0 +1,31 @@
+# Stabilization method used by AfterScan
+In order to have all frames aligned so that a steady video can be generated from them, Afterscan shifts each frame so that the hole (holes, in case of Regular 8) falls in the same location. This is achieved via OpenCV template matching feature, using a default template for each film, Super 8 and Regular 8.
+However, due to the different circumstances of each capture, it can happen that the default templates do not work well in certain cases. To cover that case, AfterScan allows to create a customized template for each project, based in the actual scanned frames. The steps to use this feature are:
+1. In AfterScan, select a clean frame: Holes clearly visible, containing entire film frame:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/98735354/202642174-1225d036-8f6e-4f8d-be05-6774bf892ef3.jpg" width="400" />
+</p>
+
+2. Click on the 'Define custom hole template' button
+3. In the pop-up window that appears, select a rectangle where the top and bottom are aligned with the film frame. Right side should include the right side of the holes, plus a margin of a 10/20 pixels, left side should leave a similar margin from the left side of the image:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/98735354/202644350-85845568-1117-46a5-8766-1c945bceca33.png" height="300" />
+</p>
+
+4. Once you are happy with the selection, press the enter key: The generated template will be displayed. If it looks good (all black except the hole, or holes, in white), dismiss the template image by pressing any key. Otherwise (all image is black or white, or holes are not clearly visible), you can try again (after dismissing the template image by pressing any key) modifying the value of the stabilization threshold
+
+Good template: 
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/98735354/202645509-c9f7325d-8daf-4cf5-9d99-7292fcce235c.png" height="200" />
+</p>
+
+Bad templates:
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/98735354/202645850-8d9e47c3-c6e3-4e9c-ad52-ea9450c13ba0.png" height="200" />
+   <img src="https://user-images.githubusercontent.com/98735354/202646088-f886538f-49c3-49f6-a920-bc26106a748b.png" height="200" />
+   <img src="https://user-images.githubusercontent.com/98735354/202647360-ca87a430-95d4-49dd-946b-8395079b1368.png" height="200" />
+</p>
+
+
+
+
