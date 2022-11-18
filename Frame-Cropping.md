@@ -1,4 +1,4 @@
-# How to crop output frames
+### How to crop output frames
 1. Frame crop settings defined in AfterScan will be applied to __all frames__. Therefore it is a prerequisite that stabilization option is selected before, with the correct film type selected (or custom template defined if required).
 2. Select a good-https://github.com/jareff-g/AfterScan/wiki/Frame-Cropping/_editlooking frame that is well centered (not important, if it is not, it will be by the stabilization process), and click on the 'Define crop area' button
 3. Select a rectangle containing the part of the frame that you want to appear in the resulting film (or output frames if film option is not selected). Even if the stabilized frames should all be aligned, it is advised to leave some margin to cater for frames that have been captured out of bounds (i.e. offset too big as to be properly stabilized)
