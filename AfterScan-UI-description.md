@@ -1,4 +1,4 @@
-### Description of the UI elements, and basic functionality
+### Description of the UI elements
 <p align="center">
 <img src="https://user-images.githubusercontent.com/98735354/202671125-b593eb0f-98eb-45c4-b608-856d8d7bf178.png" width="800" />
 </p>
