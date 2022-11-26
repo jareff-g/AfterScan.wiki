@@ -1,0 +1,12 @@
+### How to use the AfterScan job list
+![AfterScan Job List - 2022-11-26 11-24-46](https://user-images.githubusercontent.com/98735354/204084024-5fb9bc34-0ef8-4b27-8e9d-284f25544e15.png)
+
+The AfterScan job list is simple to use. Each of the four buttons perform the function they are named after:
+- Add Job: Creates a job using the current settings in the AfterScan UI and adds it to the list
+- Delete Job: Removes a job from the list
+- Rerun Job: Sets an already executed job (highlighted in greed) to be rerun in the next batch
+- Start batch: Runs all the jibs in the list which are still pending (in black)
+
+Current job being run is highlighted in blue. Once completed it will be changed to green. In case of error it will be set in red.
+
+Batch processing can be interrupted at any point by clicking on the Stop batch button (actually same button as 'Start batch', text changed).
