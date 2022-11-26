@@ -8,3 +8,4 @@ Welcome to the AfterScan wiki!
 2. [Description of AfterScan UI](https://github.com/jareff-g/AfterScan/wiki/AfterScan-UI-description)
 3. [Frame stabilization](https://github.com/jareff-g/AfterScan/wiki/Frame-Stabilization)
 4. [Frame cropping](https://github.com/jareff-g/AfterScan/wiki/Frame-Cropping)
+5. [Job list, how to handle](https://github.com/jareff-g/AfterScan/wiki/AfterScan-Job-list)
