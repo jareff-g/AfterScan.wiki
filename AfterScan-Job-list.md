@@ -1,5 +1,7 @@
 ### How to use the AfterScan job list
-![AfterScan Job List - 2022-11-26 11-24-46](https://user-images.githubusercontent.com/98735354/204084024-5fb9bc34-0ef8-4b27-8e9d-284f25544e15.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/98735354/204084024-5fb9bc34-0ef8-4b27-8e9d-284f25544e15.png" width="800" />
+</p>
 
 The AfterScan job list is simple to use. Each of the four buttons perform the function they are named after:
 - Add Job: Creates a job using the current settings in the AfterScan UI and adds it to the list
