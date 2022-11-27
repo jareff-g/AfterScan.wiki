@@ -17,7 +17,7 @@ However, due to the different circumstances of each capture, it can happen that 
 <img src="https://user-images.githubusercontent.com/98735354/202644350-85845568-1117-46a5-8766-1c945bceca33.png" height="300" />
 </p>
 
-   - Detail of selection starting at frame edge:  <img align="center" src="https://user-images.githubusercontent.com/98735354/202649223-faded6aa-e042-42af-820f-baeefd3e61c9.png" height="300" />
+   - Detail of selection starting at frame edge:  <img align="center" src="https://user-images.githubusercontent.com/98735354/204122142-32f31343-53c4-4c53-aeb8-5347f9a92566.png" height="300" />
 
 4. Once you are happy with the selection, press the enter key: The generated template will be displayed. If it looks good (all black except the hole, or holes, in white), close the template image window by pressing any key; You can now proceed to crop the image. Otherwise (all image is black or white, or holes are not clearly visible), you can try again (after dismissing the template image by pressing any key) modifying the value of the stabilization threshold
 
