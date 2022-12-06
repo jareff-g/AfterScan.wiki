@@ -12,6 +12,7 @@
 * Frame post-processing:
   * Encode all frames: By default, AfterScan starts processing with the first frame (lowest sequential number), until the last one. If this option is deselected, two edit boxes will be enabled below to allow encoding a specific range
   * Frame range: When the option to encode all frames is not selected, a specific frame range to encode can be specified here.
+  * Rotate image: Allows performing a slight (-5º to +5º) rotation of the input image, in case the output of the scanner is not perfectly aligned.
   * Stabilize threshold: Correct position of frames taking the film hole as reference. Default templates (Pattern_S8.jpg, Pattern_R8.jpg) are provided, matching the size of Raspberry Pi HS camera frames (2028x1520). They are scaled for other frame sizes within reasonable limits (validated from +50% to +50%). The threshold value on the right (0-255) allows to determine the level used to identify the holes in the film. Recommended values are 240 for color films, 210 for B&W, you might want to try other values if these don't work for you.
   * Crop: Before this option can be selected a crop area must be defined by using the ‘Image crop area’ button to the right. This allows to select the region of the original frame that will be included in the frame produced by AfterScan, so that unwanted parts of the film (sprocket hole, dirt in the borders) can be removed in the target.
   * Super 8 / Regular 8: Selects film type in order to perform stabilization using the specific template for the format (different hole positions).
