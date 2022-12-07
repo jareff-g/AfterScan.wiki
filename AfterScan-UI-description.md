@@ -2,6 +2,9 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/98735354/204221877-bd3df187-d3b9-43f0-b857-d9e0204fa99f.png" width="800" />
 </p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/98735354/206181487-beb15a81-2513-486e-81eb-8bdb11e5e3a7.png" width="800" />
+</p>
 
 * Current Frame: Displays the sequential number of the frame being processed (number extracted from the filename also displayed, as 'global'). Slider allow to manually select a specific frame in case processing should start in a frame other then the first (selection can be fine-tuned with the keyboard arrow keys, just use the mouse to set the focus on the slider).
 * Start button: Start/Stop frame processing
