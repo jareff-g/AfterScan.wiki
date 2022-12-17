@@ -18,7 +18,9 @@
   * Rotate image: Allows performing a slight (-5º to +5º) rotation of the input image, in case the output of the scanner is not perfectly aligned.
   * Stabilize threshold: Correct position of frames taking the film hole as reference. Default templates (Pattern_S8.jpg, Pattern_R8.jpg) are provided, matching the size of Raspberry Pi HS camera frames (2028x1520). They are scaled for other frame sizes within reasonable limits (validated from +50% to +50%). The threshold value on the right (0-255) allows to determine the level used to identify the holes in the film. Recommended values are 240 for color films, 210 for B&W, you might want to try other values if these don't work for you.
   * Crop: Before this option can be selected a crop area must be defined by using the ‘Image crop area’ button to the right. This allows to select the region of the original frame that will be included in the frame produced by AfterScan, so that unwanted parts of the film (sprocket hole, dirt in the borders) can be removed in the target.
-  * Force 4/3: Enforce 4:3 aspect ratio when drawing the crop area rectangle
+  * 4:3: Enforce 4:3 aspect ratio when drawing the crop area rectangle
+  * 16:9: Enforce 16:9 aspect ratio when drawing the crop area rectangle
+  * Define crop area: Define rectangle to crop source image to
   * Super 8 / Regular 8: Selects film type in order to perform stabilization using the specific template for the format (different hole positions).
   * Define custom hole template: In case good stabilization is not possible with the default templates for S8/R8, a custom template can be generated for a specific film by using this option
   * Video: When selected, AfterScan will generate a video once all the frames have been processed.
@@ -30,3 +32,4 @@
   * Video generation quality: Allows to decide whether we want to have the best quality, or a fast processing. By default, medium is selected.
   * Resolution: The resolution of the video to be generated can be specified in this field
 * Job list: This feature allows to aggregate several films so that the can be processed at once, unattended. You can add the current settings to the job list by clicking on the 'Add job button'. Once you have your list completed, clicking on 'Process jobs' will start the batch processing. Ongoing jobs are highlighted in blue, completed jobs highlighted in green. 'Delete job' and 'Rerun job' perform the obvious action each. Note that during job processing there are no warning pop-ups displayed. If existing files need to be overwritten, they will be no questions asked
+  * Suspend on end: Computer will go in suspend mode once all jobs are completed (only tested in Linux, feedback on Windows and Mac is welcome!)
