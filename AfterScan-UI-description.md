@@ -1,8 +1,5 @@
 ### Description of the UI elements
 <p align="center">
-<img src="https://user-images.githubusercontent.com/98735354/204221877-bd3df187-d3b9-43f0-b857-d9e0204fa99f.png" width="800" />
-</p>
-<p align="center">
 <img src="https://user-images.githubusercontent.com/98735354/208230540-9550c948-9ea3-4e23-804f-39aeee884d54.png" width="800" />
 </p>
 
