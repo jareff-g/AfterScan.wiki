@@ -4,4 +4,8 @@
      * No frame fill: Leave non-captured area empty (back)
      * Fake fill: Use part of the next/previous frame contained in the same capture to fill-in the missing part (not perfect, but better than blank). Please note this option required the cropping to encompass the full height of the film frame, otherwise it wont work.
      * Dumb fill: Just extend till the upper/lower edge the last row of pixels before the empty space
+* 29th Sep 2023: Some improvements to batch job handling:
+  * Items in batch job can now be loaded in the main UI (using return key, or mouse double click)
+  * If saving an item with the same name, you are given the choice to overwrite the existing one (so with the previous point, you can now edit items in batch job list).
+  * It is now possible to use the keyboard to delete ('D' key') or rerun ('R' key) jobs in the list
 
