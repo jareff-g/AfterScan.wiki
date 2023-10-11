@@ -1,3 +1,4 @@
+* 11th Oct 2023: In AfterScanAnalysis, fixed an issue that was causing the bar chart display to be too slow. Now it is really usable in order to examine the quality of the stabilization done by AfterScan and, if required, repeat specific sections with different settings.
 * 9th Oct 2023: Added field 'Video title' to allow inserting a title sequence in the video being generated. The title sequence duration will be between 5 and 10 seconds depending on the title length. Title can contain real newlines (not escaped), pasted from an external source (like notepad). The background while title is displayed is randomly extracted from the video, visualized at half speed.
 * 8th Oct 2023: UI Cleanup done: Some minor changes to have the UI more organized. Also a couple of bugs fixed (cropping aspect ratio not honored it checkbox not selected just before editing, still some popup appearing during batch mode)
 * 30th Sep 2023: 
