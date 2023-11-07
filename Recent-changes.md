@@ -1,3 +1,7 @@
+* 7th Nov 2023: Visual feedback on hole template match quality. Displayed to the right of the threshold value, it varies from 0 (worst) to 1 (best), which background color from red to green. If match quality if not good, you can try to improve by selecting a different template area, or changing the threshold value (most of the time increasing it). Please note the threshold value also applies when defining a custom template.
+
+![image](https://github.com/jareff-g/AfterScan/assets/98735354/ac533aee-47f6-4aff-9dc0-278d02c16d7c)
+
 * 11th Oct 2023: In AfterScanAnalysis, fixed an issue that was causing the bar chart display to be too slow. Now it is really usable in order to examine the quality of the stabilization done by AfterScan and, if required, repeat specific sections with different settings.
 * 9th Oct 2023: Added field 'Video title' to allow inserting a title sequence in the video being generated. The title sequence duration will be between 5 and 10 seconds depending on the title length. Title can contain real newlines (not escaped), pasted from an external source (like notepad). The background while title is displayed is randomly extracted from the video, visualized at half speed.
 * 8th Oct 2023: UI Cleanup done: Some minor changes to have the UI more organized. Also a couple of bugs fixed (cropping aspect ratio not honored it checkbox not selected just before editing, still some popup appearing during batch mode)
