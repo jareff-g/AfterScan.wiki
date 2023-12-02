@@ -1,3 +1,4 @@
+* 2nd Dec 2023: Hybrid encoding. It is now possible to alternate capture modes in ALT-Scann8 (changing from standard capture to multi-exposure and viceversa) within the same film scan session. Afterscan will recognize the mode change while running, and encode each fragment accordingly (with or without Mertens merge).
 * 28th Nov 2023: Bug fixed, previous version was always using multi-exposure encoding flow, causing standard capture encoding to fail.
 * 21 st Nov 2023: Integration of OpenCV Mertens merge in AfterScan
   * AfterScan can now process directly frames scanned in ALT-Scann8 in HDR mode, using OpenCV Mertens merge algorithm. Bash script no longer needed
