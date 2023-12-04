@@ -1,3 +1,8 @@
+* 4th Dec 2023: Recover original stabilization algorythm
+  * Since the new algorithm, more precise, was quite slow, the original one is reinstated as the default option. The new algorithm is kept (optimized) as an option (by selecting the 'precise' radio button) in case it is useful in some specific case
+  * Rearranged widgets i order to accommodate the new stabilization radio buttons for previous option
+  * Added two new options in the FPS list: 8 and 9. Apparently some cameras could be set to film at half speed in order to get double duration for the same film length (or at least I came across one such film)
+  * Some other bug fixes and minor changes (details in the commits comments)
 * 2nd Dec 2023: Hybrid encoding. It is now possible to alternate capture modes in ALT-Scann8 (changing from standard capture to multi-exposure and viceversa) within the same film scan session. Afterscan will recognize the mode change while running, and encode each fragment accordingly (with or without Mertens merge).
 * 28th Nov 2023: Bug fixed, previous version was always using multi-exposure encoding flow, causing standard capture encoding to fail.
 * 21 st Nov 2023: Integration of OpenCV Mertens merge in AfterScan
