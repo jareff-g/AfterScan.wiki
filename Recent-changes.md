@@ -1,3 +1,4 @@
+* 5th Dec 2023: Expert mode and CSV generation enabled by default
 * 4th Dec 2023: Recover original stabilization algorythm
   * Since the new algorithm, more precise, was quite slow, the original one is reinstated as the default option. The new algorithm is kept (optimized) as an option (by selecting the 'precise' radio button) in case it is useful in some specific case
   * Rearranged widgets i order to accommodate the new stabilization radio buttons for previous option
