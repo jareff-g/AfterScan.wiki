@@ -11,7 +11,7 @@
 * **Frame post-processing**:
   * **Super 8 / Regular 8**: Selects film type in order to perform stabilization using the specific template for the format (different hole positions).
   * **Encode all frames**: By default, AfterScan starts processing with the first frame (lowest sequential number), until the last one. If this option is deselected, two edit boxes will be enabled below to allow encoding a specific range
-  * **Frame range**: When the option to encode all frames is not selected, a specific frame range to encode can be specified here.
+  * **Frame range**: When the option to encode all frames is not selected, a specific frame range to encode can be specified here. Double clicking on one of these two values will display in the preview window the image corresponding to frame number entered in the edit box or, if it is empty, will enter the frame number currently selected in the 'Current Frame' box.
   * **Rotate image**: Allows performing a slight (-5º to +5º) rotation of the input image, in case the output of the scanner is not perfectly aligned.
   * **Stabilize**: Aligns position of all frames taking the sprocket hole as reference. Since T-Scann 8 drags the film by friction (vs pulling the film using the sprocket holes, as done by projectors and other scanners) positioning cannot be 100% perfect, so stabilization is required in order to avoid jumpy video. Two different algorithms can be used:
     * **Fast**: Tries to find the sprocket hole template using the specified threshold (described below)
