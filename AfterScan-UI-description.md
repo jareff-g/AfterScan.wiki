@@ -1,6 +1,6 @@
 ### Description of the UI elements
 <p align="center">
-<img src="https://github.com/jareff-g/AfterScan/assets/98735354/cd881f5b-1e93-4ae0-aacc-b5407b2f5eea" width="800" />
+<img src="https://github.com/jareff-g/AfterScan/assets/98735354/f9c3ff5b-2cdb-47ff-aaf2-328068657ee8" width="800" />
 </p>
 
 * **Current Frame**: Displays the sequential number of the frame being processed (number extracted from the filename also displayed, as 'global'). Slider allow to manually select a specific frame in case processing should start in a frame other then the first (selection can be fine-tuned with the keyboard arrow keys, just use the mouse to set the focus on the slider).
@@ -20,6 +20,7 @@
   * **4:3**: Enforce 4:3 aspect ratio when drawing the crop area rectangle
   * **16:9**: Enforce 16:9 aspect ratio when drawing the crop area rectangle
   * **Define crop area**: Define rectangle to crop source image to
+  * **Sharpen**: Performs gaussian sharpening on the output images. Code taken from cpixip on Kinograph forum ([here](https://forums.kinograph.cc/t/in-defense-of-hdr-and-4k-8mm-super8/2026/24))
   * **Denoise**: Performs cleanup of each frame by using the fastNlMeansDenoisingColored method in OpenCV. This option will have a big impact in encoding speed.
   * **Define custom hole template**: In case good stabilization is not possible with the default templates for S8/R8, a custom template can be generated for a specific film by using this option (which is strongly recommended)
   * **Threshold**: Sets the threshold to be used when trying to find the hole template in the image. Recommended values are 240 for color films, 210 for B&W, you might want to try other values if these don't work for you.
