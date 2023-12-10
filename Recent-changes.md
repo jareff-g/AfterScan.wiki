@@ -1,6 +1,8 @@
+* 10th Dec 2023: AfterScan 1.8.5 - Multi-threaded encoding
+  * Due to the features added in the last weeks (especially multi-exposure encoding) AfterScan became slower than it used to be. In order to mitigate that slowdown a bit I have added multi-threaded processing when encoding frames. The gain is a bit over 2X for standard encoding, and a bit below 2X for multi-exposure encoding. Not a revolution but still cutting the encoding time in half. Let me know if you experience any abnormal behavior (multi-threaded code is tricky, there might be still some bugs apart from the ones I already found during the development)
 * 9th Dec 2023: Added new option to sharpen output. Also corrected denoise option since the parameters were wrong, and a lot of details was lost in the resulting image, now it looks better
 * 5th Dec 2023: Expert mode and CSV generation enabled by default
-* 4th Dec 2023: Recover original stabilization algorythm
+* 4th Dec 2023: Recover original stabilization algorithm
   * Since the new algorithm, more precise, was quite slow, the original one is reinstated as the default option. The new algorithm is kept (optimized) as an option (by selecting the 'precise' radio button) in case it is useful in some specific case
   * Rearranged widgets i order to accommodate the new stabilization radio buttons for previous option
   * Added two new options in the FPS list: 8 and 9. Apparently some cameras could be set to film at half speed in order to get double duration for the same film length (or at least I came across one such film)
