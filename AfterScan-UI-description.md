@@ -38,6 +38,11 @@
   * **Video generation quality**: Allows to decide whether we want to have the best quality, or a fast processing. By default, medium is selected.
   * **Resolution**: The resolution of the video to be generated can be specified in this field
 * **Job list**: This feature allows to aggregate several films so that the can be processed at once, unattended. You can add the current settings to the job list by clicking on the **'Add job button'**. Once you have your list completed, clicking on **'Process jobs'** will start the batch processing. Ongoing jobs are highlighted in blue, completed jobs highlighted in green. **'Delete job'** and **'Rerun job'** perform the implicit action each. Note that during job processing there are no warning pop-ups displayed. If existing files need to be overwritten, they will be, no questions asked
+  * **Key navigation**:
+    * **'U'**: Move selected entry one position up
+    * **'D'**: Move selected entry one position down
+    * **'Del'**: Delete selected entry
+    * **'Return'**: Load selected entry in UI fields (to allow edition). Double click or Enter key also work
   * **Suspend on**: Computer will go in suspend mode on task completion (only tested in Linux, feedback on Windows and Mac is welcome!). Three options available:
     * **No suspend**: Computer will stay on after all tasks are completed
     * **Batch completion**: Computer will go on suspend mode once all jobs in the list are completed
