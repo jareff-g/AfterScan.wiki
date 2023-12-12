@@ -1,4 +1,6 @@
-* 11th Dec 2023: AfterScan 1.8.5 - Bugfixes and minor changes
+* 12th Dec 2023: AfterScan 1.8.7 - Allow moving job list entries
+  * Entries in job list can now be ordered using 'U' and 'D' keys to move them up an down
+* 11th Dec 2023: AfterScan 1.8.6 - Bugfixes and minor changes
   * Fixed a couple of bugs where AfterScan would hang when cancelling encoding before the end. Also some minor changes (details in commit comment)
 * 10th Dec 2023: AfterScan 1.8.5 - Multi-threaded encoding
   * Due to the features added in the last weeks (especially multi-exposure encoding) AfterScan became slower than it used to be. In order to mitigate that slowdown a bit I have added multi-threaded processing when encoding frames. The gain is a bit over 2X for standard encoding, and a bit below 2X for multi-exposure encoding. Not a revolution but still cutting the encoding time in half. Let me know if you experience any abnormal behavior (multi-threaded code is tricky, there might be still some bugs apart from the ones I already found during the development)
