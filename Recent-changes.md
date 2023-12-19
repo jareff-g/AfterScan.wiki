@@ -1,4 +1,5 @@
 * 19th Dec 2023: AfterScan 1.8.12 released. Fixes know windows specific issues. Tested on Ubuntu and Windows, but no ton Mac (feedback on this platform is welcome)
+  * One new dependency added: MatPlotLib (due to change to make title font work cross-platform)
 * 17th Dec 2023: AfterScan 1.8.5 and later do not work in Windows. [This issue](https://github.com/jareff-g/AfterScan/issues/54) tracks the problem. You can use [version 1.8.4](https://github.com/jareff-g/AfterScan/tree/e96889e0153b899b5563256939a9f3dff3786d5c) while problem is fixed.
 * 12th Dec 2023: AfterScan 1.8.7 - Allow moving job list entries
   * Entries in job list can now be ordered using 'U' and 'D' keys to move them up an down
