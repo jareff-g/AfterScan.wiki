@@ -1,3 +1,4 @@
+* 29th Dec 2023: When handling multi-exposure captures, AfterScan should be able now to handle anything between 2 and 5 exposures. By default ALT-Scan8 now generates 3 exposures, instead of 4. **Pending to be tested**
 * 19th Dec 2023: AfterScan 1.8.12 released. Fixes known windows-specific issues. Tested on Ubuntu and Windows, but not on Mac (feedback on this platform is welcome)
   * One new dependency added: MatPlotLib (due to change to allow titles to work in Windows, hopefully on Mac as well)
 * 17th Dec 2023: AfterScan 1.8.5 and later do not work in Windows. [This issue](https://github.com/jareff-g/AfterScan/issues/54) tracks the problem. You can use [version 1.8.4](https://github.com/jareff-g/AfterScan/tree/e96889e0153b899b5563256939a9f3dff3786d5c) while problem is fixed.
