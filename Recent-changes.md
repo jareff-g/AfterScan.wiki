@@ -1,4 +1,7 @@
 * 31st Dec 2023: AfterScan 1.8.18. Improved stabilization when working in multi-exposure mode by using first exposure when second exposure (the default one used for stabilization) does not produce good results. Being darker, sprocket hole pattern detection in the first frame can give better results, specially with fil which is transparent around the hole zone
+
+<img src="https://github.com/jareff-g/AfterScan/assets/98735354/1efbaf40-373a-4b23-9395-73a591c337f3" width="400" alt="Frame #1" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #1, better contrast to allow OpenCV to find the hole pattern</p> <img src="https://github.com/jareff-g/AfterScan/assets/98735354/c9a2929f-ab78-4ca5-87cd-b9607dae582d" width="400" alt="Frame #2" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #2, hole pattern not visible</p>
+
 * 29th Dec 2023: When handling multi-exposure captures, AfterScan should be able now to handle anything between 2 and 5 exposures. By default ALT-Scan8 now generates 3 exposures, instead of 4. **Pending to be tested**
 * 19th Dec 2023: AfterScan 1.8.12 released. Fixes known windows-specific issues. Tested on Ubuntu and Windows, but not on Mac (feedback on this platform is welcome)
   * One new dependency added: MatPlotLib (due to change to allow titles to work in Windows, hopefully on Mac as well)
