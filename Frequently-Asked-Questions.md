@@ -1,7 +1,21 @@
 Table of Contents:
-* [Question 1](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions#question-1): What is the effect of the fill modes (no fill, dumb, fake) listed at the bottom of the Frame post-processing area?
+* [Question 1](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions#question-1): Which other components (python or otherwise) are required to run AfterScan?
+* [Question 2](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions#question-2): What is the effect of the fill modes (no fill, dumb, fake) listed at the bottom of the Frame post-processing area?
 ***
 #### <a name="question-1"></a> Question 1
+
+**Q:** Which other components (python or otherwise) are required to run AfterScan?
+
+**A:** In order to run AfterScan you need to install, at least (there might be others), the following components (these are the package names in Linux, in Windows or MacOS might be different):
+  * python3-tk
+  * python3-pil.imagetk 
+  * python3-numpy
+  * python3-matplotlib
+  * python3-opencv
+  * python3-psutil
+  * ffmpeg
+***
+#### <a name="question-2"></a> Question 2
 
 **Q:** What is the effect of the fill modes (no fill, dumb, fake) listed at the bottom of the Frame post-processing area?
 
