@@ -1,4 +1,4 @@
-* 3rd Dec 2024: Added a [FAQ page](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions) in the wiki
+* 3rd Jan 2024: Added a [FAQ page](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions) in the wiki
 * 31st Dec 2023: AfterScan 1.8.18. Improved stabilization when working in multi-exposure mode by using first exposure when second exposure (the default one used for stabilization) does not produce good results. Being darker, sprocket hole pattern detection in the first frame can give better results, specially with fil which is transparent around the hole zone
 
 <img src="https://github.com/jareff-g/AfterScan/assets/98735354/1efbaf40-373a-4b23-9395-73a591c337f3" width="400" alt="Frame #1" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #1, better contrast to allow OpenCV to find the hole pattern</p> <img src="https://github.com/jareff-g/AfterScan/assets/98735354/c9a2929f-ab78-4ca5-87cd-b9607dae582d" width="400" alt="Frame #2" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #2, hole pattern not visible</p>
