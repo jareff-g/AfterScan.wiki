@@ -9,7 +9,7 @@ Table of Contents:
 <p align="left">
 <img src="https://github.com/jareff-g/AfterScan/assets/98735354/4b27604f-e07c-4b07-a11e-4fe9652ca4f1" width="400" />
 </p>
- The issue is that after stabilization, there will be a missing fragment of the frame, and those three modes give us the choice to decide what to do with the missing part:
+ The issue is that after stabilization, there will be a missing fragment of the frame, and those three modes give us the choice to decide what to do with the missing part. The sample selected is, by chance, an ideal use case, since the two 'real' fill options (dumb and fake) give actually good results. If instead of sky the missing part would have some other content, the result of the 'dumb' option would be mush worse. 
 
   * **No frame fill**: This one if the simplest option, and the only choice in early versions of AfterScan. The missing fragment is simply left as-is, black
 <p align="left">
@@ -21,7 +21,7 @@ Table of Contents:
 <img src="https://github.com/jareff-g/AfterScan/assets/98735354/d7454932-e783-4dd5-a0f9-459cb526ccc5" width="400" />
 </p>
 
-  * **Fake fill**: This option is normally the best choice, despite it's name. The missing part of the image is filled with the fragment in the same position on the next/previous frame, which appears in the same capture. Most of the time this will cheat the viewer (despite being 'fake') as two images in sequence are quite similar, most of the time. In some cases (change of scene in the misaligned capture, small cropping selection) will not work, but worth to try
+  * **Fake fill**: This option is normally the best choice, despite it's name. The missing part of the image is filled with the fragment in the same position on the next/previous frame, which appears in the same capture. Most of the time this will cheat the viewer (despite being 'fake') as two images in sequence are quite similar, most of the time. In some cases (change of scene in the misaligned capture, small cropping selection) will not work, but worth to try.
 <p align="left">
 <img src="https://github.com/jareff-g/AfterScan/assets/98735354/0b9d5828-cdf1-4c08-8624-b0c53da5709c" width="400" />
 </p>
