@@ -1,3 +1,7 @@
+* 5th Jan 2024: AfterScan 1.8.22: Improvement sin the rectangle selection for cropping and custom template definition
+  * Default area proposed when first defining custom template (in a future version this should become the default)
+  * Persist rectangle selection (for both cropping and custom template) to allow modifying existing one
+  * Added extra key codes to modify the selected rectangle (OS specific behavior might happen, use alphabetic keys to avoid it). Recodnized keys: 'U' (up), 'D' (down), 'L' (Left), 'R' (right), 'W' (wider), 'N' (narrower), 'T' (taller), 'S' (shorter)
 * 3rd Jan 2024: Added a [FAQ page](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions) in the wiki
 * 31st Dec 2023: AfterScan 1.8.18. Improved stabilization when working in multi-exposure mode by using first exposure when second exposure (the default one used for stabilization) does not produce good results. Being darker, sprocket hole pattern detection in the first frame can give better results, specially with fil which is transparent around the hole zone
 
