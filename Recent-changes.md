@@ -1,6 +1,12 @@
 * 13th Jan 2024: AfterScan 1.9.0
   * Stabilization is now automatic: 'Custom template' button has been removed (can be activates using -e command line option)
   * Required initialization might take a bit when loading new frames: A message and hourglass cursor will appear during initialization
+  * DO NOT FORGET to update the 5 included templates, they have been changed and the new versions are critical for the new automated stabilization process to work correctly:
+    * Pattern.R8.jpg
+    * Pattern.S8.jpg
+    * Pattern_BW.jpg
+    * Pattern_WB.jpg
+    * Pattern_Corner_TR.jpg
   * Please report any bugs you might find, there are quite a lot of changes and I'm sure I have not run through all the possible paths
 * 5th Jan 2024: AfterScan 1.8.22: Improvement sin the rectangle selection for cropping and custom template definition
   * Default area proposed when first defining custom template (in a future version this should become the default)
