@@ -1,6 +1,6 @@
 * 13th Jan 2024: AfterScan 1.9.0
   * Stabilization is now automatic: 'Custom template' button has been removed (can be activates using -e command line option)
-  * Big reels compiling different films, specially if they have been created from films shoot with different cameras, **should be encoded film by film**, as different cameras might produce film with sprocket holes at slightly different positions, so the resulting stabilized position will be different if mixed
+  * Big reels compiling different films, **specially if they have been created from films shot with different cameras**, should be encoded film by film, as different cameras might produce film with sprocket holes at slightly different positions, so the resulting stabilized position will be different if mixed
   * Required initialization might take a bit when loading new frames: A message and hourglass cursor will appear during initialization
   * **DO NOT FORGET** to update the 5 included templates, they have been changed and the new versions are critical for the new automated stabilization process to work correctly:
     * Pattern.R8.jpg
