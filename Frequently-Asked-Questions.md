@@ -1,6 +1,7 @@
 Table of Contents:
 * [Question 1](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions#question-1): Which other components (python or otherwise) are required to run AfterScan?
 * [Question 2](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions#question-2): What is the effect of the fill modes (no fill, dumb, fake) listed at the bottom of the Frame post-processing area?
+* [Question 3](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions#question-3): After encoding a big reel (diameter > 7.5cm), I see some fragments are not correctly stabilized/cropped. What can I do to solve this?
 ***
 #### <a name="question-1"></a> Question 1
 
@@ -40,4 +41,10 @@ Table of Contents:
 <img src="https://github.com/jareff-g/AfterScan/assets/98735354/0b9d5828-cdf1-4c08-8624-b0c53da5709c" width="400" />
 </p>
 
+***
+#### <a name="question-3"></a> Question 3
+
+**Q:** After encoding a big reel (diameter > 7.5cm), I see some fragments are not correctly stabilized/cropped. What can I do to solve this?
+
+**A:** Big reels are usually the result of joining several individual films, shot at different times, maybe with different cameras. In these cases (specially if different cameras were used) the position of the sprocket holes relative to the image frame will most likely be slightly different. Since that sprocket hole is the reference used to stabilize the collection of frames, if the relative position is not the same for all the stabilization and cropping will be affected. To avoid this, encode each film separately unchecking 'Encode all frames' and selecting the start/end frames for each fragment) so that you can have specific cropping rectangles for each. That should avoid the problem
 ***
