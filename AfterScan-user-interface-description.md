@@ -1,4 +1,4 @@
-### Description of the UI elements
+### Description of the user interface elements
 <p align="center">
 <img src="https://github.com/jareff-g/AfterScan/assets/98735354/f9c3ff5b-2cdb-47ff-aaf2-328068657ee8" width="800" />
 </p>
