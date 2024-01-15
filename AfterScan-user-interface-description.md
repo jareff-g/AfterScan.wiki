@@ -22,8 +22,8 @@
   * **Define crop area**: Define rectangle to crop source image to
   * **Sharpen**: Performs gaussian sharpening on the output images. Code taken from cpixip on Kinograph forum ([here](https://forums.kinograph.cc/t/in-defense-of-hdr-and-4k-8mm-super8/2026/24))
   * **Denoise**: Performs cleanup of each frame by using the fastNlMeansDenoisingColored method in OpenCV. This option will have a big impact in encoding speed.
-  * **Define custom hole template**: In case good stabilization is not possible with the default templates for S8/R8, a custom template can be generated for a specific film by using this option (which is strongly recommended)
-  * **Threshold**: Sets the threshold to be used when trying to find the hole template in the image. Recommended values are 240 for color films, 210 for B&W, you might want to try other values if these don't work for you.
+  * **Define custom hole template**: In case good stabilization is not possible with the default templates for S8/R8, a custom template can be generated for a specific film by using this option (which is strongly recommended). **Removed in 1.9.0** (template adjustment is now automatic)
+  * **Threshold**: Sets the threshold to be used when trying to find the hole template in the image. Recommended values are 240 for color films, 210 for B&W, you might want to try other values if these don't work for you. **Removed in 1.9.0** 
   * **Frame completion options**:  Even if the current version of ALT-Scann8 is quite good at capturing each frame at the right position, if might happen that a frame is captured by the scanner way too far from a centered position; in such case part of the frame will be off after stabilization. This can be managed in three ways:
     * **No frame fill**: The missing part of the frame will be left empty (black)
     * **Fake fill**: Will try to complete the missing part of the frame by using lower/upper part of the previous/next frame (contained within the same image as current frame). Not perfect, but it can hide the defect quite well
