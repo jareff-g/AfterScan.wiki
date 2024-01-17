@@ -55,15 +55,15 @@ Table of Contents:
 
 **A:** Yes, it is possible. Using the command line option '-e' you cna get back the 'Custom hole template' button that will allow you to define a custom template to match the holes of your film, same as before. However, the recommended solution (as it is the one that will be maintained) is to use the automatic stabilization proposed by default, as it should work than the 'custom template' alternative. Possible reasons why it does not work include:
   * Not having copied the new templates required by this version (Pattern.R8.jpg, Pattern.S8.jpg, Pattern_BW.jpg, Pattern_WB.jpg, Pattern_Corner_TR.jpg). You can download them from the same AfterScan Gitub project where you are right now, reading this wiki.
-  * Film being scanned not leaving enough space for the sprocket holes. If you cannot clearly see the sprocket holes in the frames you have scanned, chances are AfterScan won't see them either, causing the stabilization to fail. Below you have two examples of acceptable and not acceptable captures:
+  * Film being scanned not leaving enough space for the sprocket holes. If you cannot clearly see the sprocket holes in the frames you have scanned, chances are AfterScan won't see them either, causing the stabilization to fail. Below you have two examples of valid and invalid captures:
 <div style="display: inline-block; text-align: center;">
   <img src="https://github.com/jareff-g/AfterScan/assets/98735354/d3f546f7-131b-4d19-94ba-172467c079f2" width="400" />
-  <p>Correct capture: Sprocket hole visible (hole width should not be less than this)</p>
+  <p>Valid capture: Sprocket hole visible (hole width should not be less than this)</p>
 </div>
 
 <div style="display: inline-block; text-align: center;">
   <img src="https://github.com/jareff-g/AfterScan/assets/98735354/0e689438-673b-4140-b070-8d3191120004" width="400" />
-  <p>Incorrect capture: Sprocket hole barely visible</p>
+  <p>Invalid capture: Sprocket hole barely visible</p>
 </div>
 
 ***
