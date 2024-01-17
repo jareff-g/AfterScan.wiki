@@ -1,3 +1,11 @@
+* 17th Jan 2024: AfterScan 1.9.5 - Several changes to make the Automatic stabilization feature implemented in 1.9.0 more stable (pun intended)
+  * Automatic stabilization: settings are now stored per project (to allow correct processing in batch mode)
+  * In the 'stabilize_image' function, removed THRESH_TRIANGLE option when thresholding image since it was not only not helping, but making things worse in some cases.
+  * Small screen mode (when using less that full HD resolutions). Enables with '-1' command line option
+  * Removed 'precise/fast' stabilization options as they were not making any difference (and 'precise' mode was making encoding much slower, for nothing)
+  * Few adjustments everywhere in the UI to have correc display in both modes (small and big screen)
+  * Bugfix: Corrected issue in film type detection: Checking horizontal instead of vertical position of the hole matching template
+  * Bugfix: When editing a job in the joblist and adding it back, it was not keeping the same position (even if it appeared to be in the UI)
 * 13th Jan 2024: AfterScan 1.9.0
   * Stabilization is now automatic: 'Custom template' button has been removed (can be activates using -e command line option)
   * Big reels compiling different films, **specially if they have been created from films shot with different cameras**, should be encoded film by film, as different cameras might produce film with sprocket holes at slightly different positions, so the resulting stabilized position will be different if mixed
