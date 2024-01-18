@@ -1,3 +1,6 @@
+* 18th Jan 2023: AfterScan 1.9.6 - Tooltips added for each widget. Also some fixes released just after in version 1.9.7:
+  * Allow disabling fixes globally using command line option '-n'
+  * Do not display tooltip if widget is disabled
 * 17th Jan 2024: AfterScan 1.9.5 - Several changes to make the Automatic stabilization feature implemented in 1.9.0 more stable (pun intended)
   * Automatic stabilization: settings are now stored per project (to allow correct processing in batch mode)
   * In the 'stabilize_image' function, removed THRESH_TRIANGLE option when thresholding image since it was not only not helping, but making things worse in some cases.
