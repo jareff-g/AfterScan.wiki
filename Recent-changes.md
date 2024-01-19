@@ -1,3 +1,4 @@
+* 19th Jan 2024: AfterScan 1.9.8 - No functional changes, just splitting the tooltip code to dedicated module to allow sharing it with ALT-Scann8
 * 18th Jan 2023: AfterScan 1.9.6 - Tooltips added for each widget. Also some fixes released just after in version 1.9.7:
   * Allow disabling fixes globally using command line option '-n'
   * Do not display tooltip if widget is disabled
