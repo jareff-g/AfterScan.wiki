@@ -2,7 +2,7 @@
   * Bring back 'Custom template button'. Automatic templates stay as default option, but since they were not working fine in all cases custom template button is reinstated as a regular option. 
   * Fix random error happening when stopping threads
   * Various fixes and enhancements related to this change
-  * New option available in 'Extra options' (-x in command line): 'Display template troubleshooting info'. Useful to determine the quality of a custom template. Displays the template itself as well and the match in the target image, together with some technical info used during the development. Can be used with and without stabilization enabled, which can be used to have some visual feedback about how good (or bad) a custom template is 
+  * New option available in 'Extra options' (-x in command line): 'Display template troubleshooting info'. Useful to determine the quality of a custom template. Displays the template itself as well and the match in the target image, together with some technical info used during the development. Can be used with and without stabilization enabled, which can be used to have some visual feedback about how good (or bad) a custom template is.
 * 19th Jan 2024: AfterScan 1.9.8 - No functional changes, just splitting the tooltip code to dedicated module to allow sharing it with ALT-Scann8
 * 18th Jan 2023: AfterScan 1.9.6 - Tooltips added for each widget. Also some fixes released just after in version 1.9.7:
   * Allow disabling fixes globally using command line option '-n'
@@ -33,7 +33,7 @@
 * 3rd Jan 2024: Added a [FAQ page](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions) in the wiki
 * 31st Dec 2023: AfterScan 1.8.18. Improved stabilization when working in multi-exposure mode by using first exposure when second exposure (the default one used for stabilization) does not produce good results. Being darker, sprocket hole pattern detection in the first frame can give better results, specially with fil which is transparent around the hole zone
 
-<img src="https://github.com/jareff-g/AfterScan/assets/98735354/1efbaf40-373a-4b23-9395-73a591c337f3" width="400" alt="Frame #1" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #1, better contrast to allow OpenCV to find the hole pattern</p> <img src="https://github.com/jareff-g/AfterScan/assets/98735354/c9a2929f-ab78-4ca5-87cd-b9607dae582d" width="400" alt="Frame #2" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #2, hole pattern not visible</p>
+<img src="https://github.com/jareff-g/AfterScan/assets/98735354/1efbaf40-373a-4b23-9395-73a591c337f3" width="200" alt="Frame #1" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #1, better contrast to allow OpenCV to find the hole pattern</p> <img src="https://github.com/jareff-g/AfterScan/assets/98735354/c9a2929f-ab78-4ca5-87cd-b9607dae582d" width="200" alt="Frame #2" style="max-width:100%; height:auto;"> <p style="font-style:italic; color:#555;">HDR Frame #2, hole pattern not visible</p>
 
 * 29th Dec 2023: When handling multi-exposure captures, AfterScan should be able now to handle anything between 2 and 5 exposures. By default ALT-Scan8 now generates 3 exposures, instead of 4. **Pending to be tested**
 * 19th Dec 2023: AfterScan 1.8.12 released. Fixes known windows-specific issues. Tested on Ubuntu and Windows, but not on Mac (feedback on this platform is welcome)
