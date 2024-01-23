@@ -1,4 +1,4 @@
-* 23rd Jan 2024: AfterScan 1.9.20
+* 23rd Jan 2024: AfterScan 1.9.21
   * Bring back 'Custom template button'. Automatic templates stay as default option, but since they were not working fine in all cases custom template button is reinstated as a regular option. 
   * Fix random error happening when stopping threads
   * Various fixes and enhancements related to this change
