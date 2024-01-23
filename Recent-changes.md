@@ -1,3 +1,8 @@
+* 23rd Jan 2024: AfterScan 1.9.20
+  * Bring back 'Custom template button'. Automatic templates stay as default option, but since they were not working fine in all cases custom template button is reinstated as a regular option. 
+  * Fix random error happening when stopping threads
+  * Various fixes and enhancements related to this change
+  * New option available in 'Extra options' (-x in command line): 'Display template troubleshooting info'. Useful to determine the quality of a custom template. Displays the template itself as well and the match in the target image, together with some technical info used during the development. Can be used with and without stabilization enabled, which can be used to have some visual feedback about how good (or bad) a custom template is 
 * 19th Jan 2024: AfterScan 1.9.8 - No functional changes, just splitting the tooltip code to dedicated module to allow sharing it with ALT-Scann8
 * 18th Jan 2023: AfterScan 1.9.6 - Tooltips added for each widget. Also some fixes released just after in version 1.9.7:
   * Allow disabling fixes globally using command line option '-n'
