@@ -1,3 +1,9 @@
+* 26th Jan 2024: AfterScan 1.9.31
+  * Bugfix: Batch mode sometimes not starting
+  * Bugfix: Prevent error if template is wider than search area 
+  * Bugfix: When generating video sometimes an error was raised due to missing frames, when none was missing
+  * During stabilization, ignore vertical shift if bigger then 350 pixels (too bad to be corrected)
+  * Add 'video time' counter in current frame box
 * 23rd Jan 2024: AfterScan 1.9.22
   * Bring back 'Custom template button'. Automatic templates stay as default option, but since they were not working fine in all cases custom template button is reinstated as a regular option. 
   * Fix random error happening when stopping threads
