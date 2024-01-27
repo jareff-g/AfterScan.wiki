@@ -35,7 +35,11 @@ slower than the previous one, but can help in some specific cases
   * **FPS**: Specifies the frames per second of the original film (18 FPS usually for Super 8)
   * **Video generation quality**: Allows to decide whether we want to have the best quality, or a fast processing. By default, medium is selected.
   * **Resolution**: The resolution of the video to be generated can be specified in this field
-* **Job list**: This feature allows to aggregate several films so that the can be processed at once, unattended. You can add the current settings to the job list by clicking on the **'Add job button'**. Once you have your list completed, clicking on **'Process jobs'** will start the batch processing. Ongoing jobs are highlighted in blue, completed jobs highlighted in green. **'Delete job'** and **'Rerun job'** perform the implicit action each. Note that during job processing there are no warning pop-ups displayed. If existing files need to be overwritten, they will be, no questions asked
+* **Extra options**: Displays the sequential number of the frame being processed (number extracted from the filename also displayed, as * 
+  * **Display template troubleshooting info**: Opens a popup window should template technical info, updated in real time as frame encoding goes on. Also highlights in the preview frame the template search area (white rectangle) and the detected template (green rectangle). 
+    * **Warning**: Use only for troubleshooting custom templates, and make sure it is disabled before generating your stabilized/cropped frames and video, since the rectangles will stay.
+
+**Job list**: This feature allows to aggregate several films so that the can be processed at once, unattended. You can add the current settings to the job list by clicking on the **'Add job button'**. Once you have your list completed, clicking on **'Process jobs'** will start the batch processing. Ongoing jobs are highlighted in blue, completed jobs highlighted in green. **'Delete job'** and **'Rerun job'** perform the implicit action each. Note that during job processing there are no warning pop-ups displayed. If existing files need to be overwritten, they will be, no questions asked
   * **Key navigation**:
     * **'U'**: Move selected entry one position up
     * **'D'**: Move selected entry one position down
