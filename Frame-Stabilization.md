@@ -25,6 +25,20 @@ However, due to the different circumstances of each capture, it can happen that 
 
    - Bad templates: <img align="center" src="https://user-images.githubusercontent.com/98735354/202645850-8d9e47c3-c6e3-4e9c-ad52-ea9450c13ba0.png" height="200" /> <img align="center" src="https://user-images.githubusercontent.com/98735354/202646088-f886538f-49c3-49f6-a920-bc26106a748b.png" height="200" /> <img align="center" src="https://user-images.githubusercontent.com/98735354/202647360-ca87a430-95d4-49dd-946b-8395079b1368.png" height="200" />
 
+### How to troubleshoot a custom template
+By enabling the 'Display template troubleshooting info' in the 'Extra options' area in the bottom right of AfterScan, a popup window will appear displaying some template-related technical info, as well as the template being used and the image fragment where the template has been detected:
+
+<p align="center">
+<img src="https://github.com/jareff-g/AfterScan/assets/98735354/523bff5e-7f13-48f1-bcc9-46db8011403c" height="400" />
+</p>
+
+Also, in the preview image of the current frame, the area where AfterScan searched for the template is highlighted in white, and the detected template in green. 
+
+<p align="center">
+<img src="https://github.com/jareff-g/AfterScan/assets/98735354/dc90ca05-e2b0-4d4f-b441-5e7e744873a1" height="400" />
+</p>
+
+With this option activated while you perform a test run of the encoding you can have a better idea of the efficiency of the custom template you have defined.
 
 
 
