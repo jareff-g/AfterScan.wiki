@@ -1,3 +1,6 @@
+* 1st Feb 2024: AfterScan 1.10.6 (in develop branch)
+  * Main change in this version is technical (code cleanup in template handling area)
+  * Also included some small (but relevant) changes that I have the sensation have made some noticeable improvement in stabilization area, in case you want to try (and provide feedback). If you do, remember to refresh the templates (Pattern*.jpg files) as well
 * 26th Jan 2024: AfterScan 1.9.31
   * Bugfix: Batch mode sometimes not starting
   * Bugfix: Prevent error if template is wider than search area 
