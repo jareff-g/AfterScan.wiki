@@ -10,5 +10,5 @@ Welcome to the AfterScan wiki!
 4. [Frame cropping](https://github.com/jareff-g/AfterScan/wiki/Frame-Cropping)
 5. [Job list, how to handle](https://github.com/jareff-g/AfterScan/wiki/AfterScan-Job-list)
 6. [AfterScan execution quality analysis](https://github.com/jareff-g/AfterScan/wiki/AfterScan-Analysis)
-7. [Frequently Asked Questions](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions)   🆕
-8. [Recent changes](https://github.com/jareff-g/AfterScan/wiki/Recent-changes)
+7. [Frequently Asked Questions](https://github.com/jareff-g/AfterScan/wiki/Frequently-Asked-Questions)
+8. [Recent changes](https://github.com/jareff-g/AfterScan/wiki/Recent-changes)   👈
