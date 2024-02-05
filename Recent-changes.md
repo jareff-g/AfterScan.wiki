@@ -1,3 +1,13 @@
+* 5th Feb 2023: AfterScan 1.11.0
+  * Added Gamma correction feature. Good alternative to multi-exposure (faster and, I would say, better)
+  * Fixed issue where application was hanging on exit due to crashed threads 
+  * Display template debug rectangles only in popup window: It means template match can now be monitored while encoding, without affecting the resulting image
+  * After frame encoding has concluded, leave the average match quality visible in the widget, while generating video (it will also be added to the csv filename, if enabled)
+  * Default templates for S8 and R8 are now at 1:1 scale with the default image size (2028x1520), and resized for other dimensions
+  * Code cleanup - Template handling factorized in two classes, code is now clearer. Due to this change backwards compatibility is dropped, as conversion would add too much complexity to the code.
+  * Disable job list while encoding, to prevent problems if clicked 
+  * Prevent mix of jpg and png in source folder. Even if it looked as a good idea, it is not. Jpg takes priority in case of mix
+  * Several miscellaneous bugfixes everywhere (details in the commits) 
 * 1st Feb 2024: AfterScan 1.10.6 (in develop branch)
   * Main change in this version is technical (code cleanup in template handling area)
   * Also included some small (but relevant) changes that I have the sensation have made some noticeable improvement in stabilization area, in case you want to try (and provide feedback). If you do, remember to refresh the templates (Pattern*.jpg files) as well. Also to note, format of config files (*.json) has changed, and backward compatibility is not maintained.
