@@ -5,6 +5,7 @@
   * After frame encoding has concluded, leave the average match quality visible in the widget, while generating video (it will also be added to the csv filename, if enabled)
   * Default templates for S8 and R8 are now at 1:1 scale with the default image size (2028x1520), and resized for other dimensions
   * Code cleanup - Template handling factorized in two classes, code is now clearer. Due to this change backwards compatibility is dropped, as conversion would add too much complexity to the code.
+    * As a result of this change, default templates for S8/R8 now work better, you might want to give them a try  ✅
   * Disable job list while encoding, to prevent problems if clicked 
   * Prevent mix of jpg and png in source folder. Even if it looked as a good idea, it is not. Jpg takes priority in case of mix
   * Several miscellaneous bugfixes everywhere (details in the commits) 
