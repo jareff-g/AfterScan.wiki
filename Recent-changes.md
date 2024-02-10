@@ -1,3 +1,8 @@
+* 7th Feb 2023: AfterScan 1.11.2
+  * Few UI fixes
+  * Set 1600x1200 as default video resolution (closest one to generated frames)
+  * Set 'VeryFast' as default video encoding speed
+  * Recover stabilization extended search. Makes sprocket hole search area 50 pixels wider
 * 5th Feb 2023: AfterScan 1.11.0
   * Added Gamma correction feature. Good alternative to multi-exposure (faster and, I would say, better)
   * Fixed issue where application was hanging on exit due to crashed threads 
