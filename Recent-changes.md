@@ -1,6 +1,6 @@
 * 25th Feb 2024: AfterScan 1.11.3
   * Updated AfterScan to use Class Tooltips (same as ALT-Scann8). No functional changes
-  * If you get this version, remember to up`date as well tooltip.py
+  * If you get this version, remember to update as well tooltip.py
 * 7th Feb 2024: AfterScan 1.11.2
   * Few UI fixes
   * Set 1600x1200 as default video resolution (closest one to generated frames)
