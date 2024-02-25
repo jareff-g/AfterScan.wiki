@@ -1,9 +1,12 @@
-* 7th Feb 2023: AfterScan 1.11.2
+* 25th Feb 2024: AfterScan 1.11.3
+  * Updated AfterScan to use Class Tooltips (same as ALT-Scann8). No functional changes
+  * If you get this version, remember to up`date as well tooltip.py
+* 7th Feb 2024: AfterScan 1.11.2
   * Few UI fixes
   * Set 1600x1200 as default video resolution (closest one to generated frames)
   * Set 'VeryFast' as default video encoding speed
   * Recover stabilization extended search. Makes sprocket hole search area 50 pixels wider
-* 5th Feb 2023: AfterScan 1.11.0
+* 5th Feb 2024: AfterScan 1.11.0
   * Added Gamma correction feature. Good alternative to multi-exposure (faster and, I would say, better)
   * Fixed issue where application was hanging on exit due to crashed threads 
   * Display template debug rectangles only in popup window: It means template match can now be monitored while encoding, without affecting the resulting image
