@@ -1,3 +1,8 @@
+* 20th Jul 2024: AfterScan 1.11.4
+  * Rename 'aux' folder to 'temp'
+  * Retrieve film type detection templates from main folder, not from aux/temp folder
+  * Allow defining custom template when expert mode disabled
+  * Allow disabling custom template by clicking on the button while enabled
 * 25th Feb 2024: AfterScan 1.11.3
   * Updated AfterScan to use Class Tooltips (same as ALT-Scann8). No functional changes
   * If you get this version, remember to update as well tooltip.py
