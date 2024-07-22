@@ -1,3 +1,6 @@
+* 20th Jul 2024: AfterScan 1.11.5
+  * Revert disabling custom template to original code
+  * Display smaller custom template and crop windows when using -1 command line parameter
 * 20th Jul 2024: AfterScan 1.11.4
   * Rename 'aux' folder to 'temp'
   * Retrieve film type detection templates from main folder, not from aux/temp folder
