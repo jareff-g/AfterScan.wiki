@@ -1,3 +1,10 @@
+* 05th Aug 2024: AfterScan 1.11.7
+  * Disable low contrast checkbox while running
+* 02nd Aug 2024: AfterScan 1.11.6
+  * Fix problems with low contrast films
+    * Add new checkbox 'Low contrast helper'
+    * Only when new checkbox selected, use OTSU algorythm for thresholding (both when defining custom template, and when stabilizing image)
+- Reorganize stabilization/cropping controls to allow placing new checkbox
 * 20th Jul 2024: AfterScan 1.11.5
   * Revert disabling custom template to original code
   * Display smaller custom template and crop windows when using -1 command line parameter
