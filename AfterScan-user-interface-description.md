@@ -1,6 +1,6 @@
 ### Description of the user interface elements
 <p align="center">
-<img src="https://github.com/jareff-g/AfterScan/assets/98735354/50d335b6-8225-4ab3-ab45-7e8baa170b74" width="800" />
+<img src="https://github.com/user-attachments/assets/b96d8a4c-33c2-498b-929a-36b00278552a" width="800" />
 </p>
 
 * **Current Frame**: Displays the sequential number of the frame being processed (number extracted from the filename also displayed, as 'global'). Slider allow to manually select a specific frame in case processing should start in a frame other then the first (selection can be fine-tuned with the keyboard arrow keys, just use the mouse to set the focus on the slider). Also displays (film time) the timestamp of the frame in the film being scanned
@@ -16,6 +16,7 @@
   * **Stabilize**: Aligns position of all frames taking the sprocket hole as reference. Since T-Scann 8 drags the film by friction (vs pulling the film using the sprocket holes, as done by projectors and other scanners) positioning cannot be 100% perfect, so stabilization is required in order to avoid generating a jumpy video. 
 slower than the previous one, but can help in some specific cases
     * **Custom hole template**: In case good stabilization is not possible with the default templates generated for S8/R8, a user-defined template can be created for each film by using this option (which is strongly recommended).
+    * **Low contrast helper**: When defining a custom template for a film with low contrast frames, the resulting template can be totally black. In such cases this option should be used (both when defining the template and when stabilizing the frames).
   * **Crop**: Before this option can be selected a crop area must be defined by using the ‘Image crop area’ button to the right. This allows to select the region of the original frame that will be included in the frame produced by AfterScan, so that unwanted parts of the film (sprocket hole, dirt in the borders) can be removed in the target.
     * **4:3**: Enforce 4:3 aspect ratio when drawing the crop area rectangle
     * **16:9**: Enforce 16:9 aspect ratio when drawing the crop area rectangle
