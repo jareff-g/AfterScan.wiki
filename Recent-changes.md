@@ -1,3 +1,5 @@
+* 06th Aug 2024: AfterScan 1.11.8
+  * Bug fixed: When encoding using PNG files as input, JPG files were generated on the output folder. Caused by a regression durign HDR implementation.
 * 05th Aug 2024: AfterScan 1.11.7
   * Disable low contrast checkbox while running
 * 02nd Aug 2024: AfterScan 1.11.6
