@@ -1,3 +1,5 @@
+*25th November 2024: AfterScan 1.11.9 (delivered only in develop branch)
+  * Bug fixed: Error when defining custom template with frames usign resolutions lower than 2028x1520
 * 06th Aug 2024: AfterScan 1.11.8
   * Bug fixed: When encoding using PNG files as input, JPG files were generated on the output folder. Caused by a regression durign HDR implementation.
 * 05th Aug 2024: AfterScan 1.11.7
