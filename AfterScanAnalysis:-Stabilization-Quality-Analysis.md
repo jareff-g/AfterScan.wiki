@@ -1,6 +1,12 @@
 Due to fact the T-Scann8 scanner pulls the film by friction, not using the sprocket holes, each captured frame are not in the same exact position as the others. Frames are stopped for capture using an UV led and photo-transistor combination to detect when the sprocket hole is at the right position to make sure the whole frame is captured. However this position is not 100% consistent for each and every frame.
 
-To help evaluating the overall quality of a given film capture AfterScan, the post-processing tool, detected when a given frame is too badly misaligned (the full frame is not visible in the capture) as to perform a correct stabilization, increasing a counter (and the percentage of the total frames) displayed in the UI (in the option 'Alert when image is out of bounds'). This information can also be persisted to a CSV file by usign the '-c' command line option when starting AfterScan. The CSV file can be used later by the AfterScanAnalysis tool in order to provide more details about the distribution of the 'too-misaligned' frames.
+To help evaluating the overall quality of a given film capture AfterScan, the post-processing tool, detected when a given frame is too badly misaligned (the full frame is not visible in the capture) as to perform a correct stabilization, increasing a counter (and the percentage of the total frames) displayed in the UI (in the option 'Alert when image is out of bounds', example below is an extreme case where 83% of the frames were totally out of sync). 
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/98bb3a84-5e8b-4986-a9c1-ca5d886dc804" width="400" />
+</p>
+
+This information can also be persisted to a CSV file by usign the '-c' command line option when starting AfterScan. The CSV file can be used later by the AfterScanAnalysis tool in order to provide more details about the distribution of the 'too-misaligned' frames.
 
 The filename of each generated CSV file contains the following info: date/time of the stabilization, project name, total number of frames, percentage of 'too-misaligned' frames and the average frame match level (as displayed in AfterScan for each frame).
 
