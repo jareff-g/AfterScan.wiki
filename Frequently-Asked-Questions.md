@@ -53,7 +53,7 @@ Table of Contents:
 
 **Q:** Starting with AfterScan 1.9.0, the stabilization is not working as before. Is there any way to have the same behavior as before 1.9.0?
 
-**A:** Yes, it is possible. 'Custom hole template' button, briefly removed before 1.9.22, is now back. The tentative to have templates fully automated was working well in some cases but not in all. Therefore the new option is kept as default option, but custom templates are stil the recommended option to have a good stabilization adapted to each film. However, if you still experience troubles in this area, one possible reason why it might not work is that the film being treated was scanned not leaving enough space for the sprocket holes. If you cannot clearly see the sprocket holes in the frames you have scanned, chances are AfterScan won't see them either, causing the stabilization to fail. Below you have two examples of valid and invalid captures:
+**A:** Yes, it is possible. 'Custom hole template' button, briefly removed before 1.9.22, is now back. The tentative to have templates fully automated was working well in some cases but not in all (\*). Therefore the new option is kept as default option, but custom templates are stil the recommended option to have a good stabilization adapted to each film. However, if you still experience troubles in this area, one possible reason why it might not work is that the film being treated was scanned not leaving enough space for the sprocket holes. If you cannot clearly see the sprocket holes in the frames you have scanned, chances are AfterScan won't see them either, causing the stabilization to fail. Below you have two examples of valid and invalid captures:
 <div style="display: inline-block; text-align: center;">
   <img src="https://github.com/jareff-g/AfterScan/assets/98735354/d3f546f7-131b-4d19-94ba-172467c079f2" width="400" />
   <p>Valid capture: Sprocket hole visible (hole width should not be less than this)</p>
@@ -63,5 +63,6 @@ Table of Contents:
   <img src="https://github.com/jareff-g/AfterScan/assets/98735354/0e689438-673b-4140-b070-8d3191120004" width="400" />
   <p>Invalid capture: Sprocket hole barely visible</p>
 </div>
+* Update Nov 2024: Automatic stabilizatiot wihout defining custom templates now works pretty well in most cases
 
 ***
