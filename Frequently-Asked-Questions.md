@@ -63,6 +63,6 @@ Table of Contents:
   <img src="https://github.com/jareff-g/AfterScan/assets/98735354/0e689438-673b-4140-b070-8d3191120004" width="400" />
   <p>Invalid capture: Sprocket hole barely visible</p>
 </div>
-* Update Nov 2024: Automatic stabilizatiot wihout defining custom templates now works pretty well in most cases
+* Update Nov 2024: Automatic stabilization wihout defining custom templates now works pretty well in most cases
 
 ***
