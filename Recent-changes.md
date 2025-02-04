@@ -1,3 +1,8 @@
+* 3rd February 2025
+AfterScan 1.11.12
+  * Fix bug in Mac OS: Main window size too small to contain all widgets
+  * Fix issue with custom template filenames: Default filename and specific filename (based on video filename) where mixed up at project load time, which was a problem specially when processing job lists.
+  * Allow pasting current frame in from/to edit boxes by clicking the mouse middle button, even if the edit box is not empty (but content must not be selected, otherwise it will be added on top)
 * 25th November 2024: AfterScan 1.11.9 (delivered only in develop branch)
   * Bug fixed: Error when defining custom template with frames using resolutions lower than 2028x1520
 * 06th Aug 2024: AfterScan 1.11.8
