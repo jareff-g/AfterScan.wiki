@@ -42,7 +42,7 @@
   * **Resolution**: The resolution of the video to be generated can be specified in this field
   * ** Custom FFMpeg path**: Is case FFMpeg is not reachable in the system path, a specific path might be added here.
 * **Expert options**
-  * **FrameSync Viewer**: Opens a popup window to allow monitoring the stabilization process while it happens, and also editing misaligned frames manually, if required, once the encoding is complete. A dedicated wiki page will be created for this feature.
+  * **FrameSync Viewer**: Opens a popup window to allow monitoring the stabilization process while it happens, and also editing misaligned frames manually, if required, once the encoding is complete. Details about how to work with FrameSync Viewer can be found on [this page](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer).
 
 **Job list**: This feature allows to aggregate several films so that the can be processed at once, unattended. You can add the current settings to the job list by clicking on the **'Add job button'**. Once you have your list completed, clicking on **'Process jobs'** will start the batch processing. Ongoing jobs are highlighted in blue, completed jobs highlighted in green. **'Delete job'** and **'Rerun job'** perform the implicit action each. Note that during job processing there are no warning pop-ups displayed. If existing files need to be overwritten, they will be, no questions asked
   * **Key navigation**:
