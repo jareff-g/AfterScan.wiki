@@ -1,3 +1,20 @@
+* 23rd February 2025 - AfterScan version 1.20 (Only in develop branch for now. Please open issues if any problems)
+  * Improved stabilization algorithm, with dynamic thresholding. It brings two stabilization modes:
+    * Default: Already better than in previous versions
+    * High-accuracy alignment: Even better stabilization, at the cost of slower processing
+  * FrameSync Viewer: Misaligned Frame monitor/editor
+    * Allows to monitor in real time the stabilization done by AfterScan
+    * Detects and adds to an internal list frames that are not perfectly aligned (again, two levels, either those that are clearly nos aligned, or include also those which are only slightly misaligned (quite often not visible to the eye)
+    * Also, for the perfectionists, once encoding is over it allows to manually adjust misaligned frames to exactly match the template being used
+  * New dedicated folders:
+    * Resources: To store:
+        * Custom templates defined by the user (existing custom templates created with previous version will be copied over from the 'tmp' folder)
+        * Lists of misaligned frames (per source folder), to allow postponing the manual edition
+    * Logs: For log files (old logs will NOT be copied over from 'tmp')
+  *  Bugs fixed:
+    * Video generation stuck at the end: This bug was found almost a year ago, now it has been fixed (via tunning of ffmpeg command line)
+    * Normalize job names: Before, Job name (as shown in the Job list) was made up of all the elements displayed in the listbox, which was causing problems when handling the list. Now only the video filename is used (and enforced i fnot entered), so that handling is more consistent
+    * Plenty of minor other bugs fixed everywhere, details in the commits details
 * 3rd February 2025
 AfterScan 1.11.12
   * Fix bug in Mac OS: Main window size too small to contain all widgets
