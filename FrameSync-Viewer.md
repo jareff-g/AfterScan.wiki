@@ -7,8 +7,8 @@ FrameSync Viewer, introduced in AfterScan 1.20, provides a real-time view of the
 
 ## Elements of the FrameSync Viewer Popup
 - **Vertical Frame Slices (Left Panel)**: These three graphical elements illustrate the stabilization process:
-  - **Template**: Displays the current stabilization template (user-defined or default). This static reference aids manual alignment when needed.
-  - **Stabilized Frame**: Shows a left-side slice of the current frame post-stabilization. If successful, its sprocket hole aligns with the template; misalignment indicates detection issues.
+  - **Template**: Displays the current stabilization template (user-defined or default). This static reference aids manual alignment when needed (using the two horizontal green lines aligned with the hole edges, reaching to the middle slice with the stabilized image).
+  - **Stabilized Frame**: Shows a left-side slice of the current frame post-stabilization. If successful, its sprocket hole aligns with the template; misalignment indicates detection issues. A colored rectangle is positioned around the area where the template has been detected; If the position is good, color is green, orange means the position is not exact, red means the position is clearly wrong.
   - **B/W Frame Before Stabilization**: The same slice pre-stabilization, converted to black-and-white to highlight sprocket holes. Poor conversion quality (e.g., due to lighting) can prevent automatic alignment, prompting the creation of FrameSync Viewer. Since AfterScan 1.20, fewer frames require manual adjustment, making this task manageable.
 
 - **Misaligned Frames**: Displays the number and percentage of frames AfterScan couldn’t align properly out of those processed.
