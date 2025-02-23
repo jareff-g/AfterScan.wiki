@@ -1,4 +1,8 @@
 # FrameSync Viewer
+<p align="center">
+<img src="https://github.com/user-attachments/assets/9cbeefd6-3ca5-4aa1-8d32-da9b747d8671" width="600" />
+</p>
+
 FrameSync Viewer, introduced in AfterScan 1.20, provides a real-time view of the stabilization process and allows manual frame alignment when AfterScan struggles to stabilize frames automatically—typically due to overexposure or unclear sprocket holes. Below is an explanation of each element in the FrameSync Viewer popup window.
 
 ## Elements of the FrameSync Viewer Popup
