@@ -1,7 +1,7 @@
 Welcome to the AfterScan wiki!
 
 <p align="center">
-<img align="center" src="https://user-images.githubusercontent.com/98735354/202767514-1c928ce2-c593-45d1-a2eb-dff5ca62d763.gif"/>
+<img align="center" src="https://github.com/user-attachments/assets/e54b0123-aa4a-4eb7-b225-e1a6171e2bf3"/>
 </p>
 
 1. [General project description](https://github.com/jareff-g/AfterScan/wiki/AfterScan:-8mm,-Super-8-film-post-scan-utility)
