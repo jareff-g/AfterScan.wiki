@@ -7,7 +7,7 @@ In order to have all frames aligned so that a steady video can be generated from
 However, due to the different circumstances of each capture, it can happen that the default templates do not work well in certain cases. To cover that case, AfterScan allows to create a customized template for each project, based in the actual scanned frames. 
 
 ## Update 23rd Feb 2025
-As of AfterScan version 1.20, integrated templates for 8mm and Super 8 work pretty decently, so using custom templates is no longer the recommended option. Also in that version a lot of work has been done in the stabilization area, making it much stronger than in previous versions. But since there will be always a few borderline cases that AfterScan will not be able to handle (frames with extreme over-exposition is usually the case), an integrated tool (FrameSync Viewer) has been added to allow manually editing them. You can see the details [here](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer).
+As of AfterScan version 1.20, integrated templates for 8mm and Super 8 work pretty decently, so **using custom templates is no longer the recommended option**. Also in that version a lot of work has been done in the stabilization area, making it much stronger than in previous versions. But since there will be always a few borderline cases that AfterScan will not be able to handle (frames with extreme over-exposition is usually the case), an integrated tool (FrameSync Viewer) has been added to allow manually editing them. You can see the details [here](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer).
 
 ### How to define a custom template
 1. In AfterScan, select a clean frame: Holes clearly visible, containing entire film frame:
