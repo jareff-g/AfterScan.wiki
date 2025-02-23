@@ -1,6 +1,6 @@
 ### Description of the user interface elements
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b96d8a4c-33c2-498b-929a-36b00278552a" width="800" />
+<img src="https://github.com/user-attachments/assets/85f644c9-cb28-428e-9f58-8709ffb34c3b" width="800" />
 </p>
 
 * **Current Frame**: Displays the sequential number of the frame being processed (number extracted from the filename also displayed, as 'global'). Slider allow to manually select a specific frame in case processing should start in a frame other then the first (selection can be fine-tuned with the keyboard arrow keys, just use the mouse to set the focus on the slider). Also displays (film time) the timestamp of the frame in the film being scanned
