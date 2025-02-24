@@ -1,6 +1,6 @@
 # FrameSync Viewer
 <p align="center">
-<img src="https://github.com/user-attachments/assets/9cbeefd6-3ca5-4aa1-8d32-da9b747d8671" width="600" />
+<img src="https://github.com/user-attachments/assets/a247c05b-02b1-45d7-b06d-80e0fe47a1bb" width="600" />
 </p>
 
 FrameSync Viewer, introduced in AfterScan 1.20, provides a real-time view of the stabilization process and allows manual frame alignment when AfterScan struggles to stabilize frames automatically—typically due to overexposure or unclear sprocket holes. Below is an explanation of each element in the FrameSync Viewer popup window.
@@ -30,16 +30,16 @@ FrameSync Viewer, introduced in AfterScan 1.20, provides a real-time view of the
   - Keyboard: `PgUp` (previous), `PgDn` (next).
   - Numbers beside controls show frames before (left) and after (right) the current frame.
 
-- **Manual Frame Shift Controls**: Adjust misaligned frames to match the template:
-  - Buttons: Shift 1 pixel per click (fine-tuning).
-  - Keyboard: Arrow keys shift 20 pixels (alone), 10 pixels (with Ctrl), or 5 pixels (with Shift).
-  - Tip: Adjust the threshold (below) before shifting for optimal results.
-
 - **Manual Threshold Controls**: Modify the B&W conversion threshold to make sprocket holes visible:
   - Single arrows: ±1 unit.
   - Double arrows: ±5 units.
   - Keyboard: `Home` (+5), `End` (-5).
   - AfterScan auto-calculates thresholds, but manual tweaks help in tough cases.
+
+- **Manual Frame Shift Controls**: Adjust misaligned frames to match the template:
+  - Buttons: Shift 1 pixel per click (fine-tuning).
+  - Keyboard: Arrow keys shift 20 pixels (alone), 10 pixels (with Ctrl), or 5 pixels (with Shift).
+  - Tip: Adjust the threshold (below) before shifting for optimal results.
 
 - **Delete All Collected Frame Info**: Clears all misaligned frame data, including user edits. Use cautiously—a confirmation popup prevents accidental clicks.
 
@@ -52,6 +52,8 @@ FrameSync Viewer, introduced in AfterScan 1.20, provides a real-time view of the
   - **Roller-Pinch**: Essential for consistent frame capture, accounting for friction-based deviations versus traditional sprocket mechanisms.
   - **Cleanliness**: Clean the capstan and pinch-roller every 20,000 frames. Consider spare sets for quick swaps. Monitor wear—replace as needed (see [ALT-Scann8 FAQ #9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-9)).
   - **Materials**: Tennis racket grip tape (e.g., Torulf’s recommendation) works well—opt for a reputable brand for durability.
+
+- **Use threshold first**: When manually editing a misaligned frame, try to use first the threshold controls, to allow the automatic AfterScan alignment to kick-in once the sprocket hole is recognizable. Only for extreme cases where adjusting threshold does not clearly identify the hole, you can revert to manually shifting the frame in the required direction.
 
 - **Misalignment Detection**: Only active while FrameSync Viewer is open. Since AfterScan 1.20’s improved stabilization, this avoids unnecessary popups for users skipping FrameSync.
 
