@@ -1,3 +1,6 @@
+* 24rd February 2025 - AfterScan version 1.21
+  * Move up threshold controls in FrameSync Viewer to show thy should be used in preference.
+  * Some minor bug fixes
 * 23rd February 2025 - AfterScan version 1.20 (Only in develop branch for now. Please open issues if any problems)
   * Improved stabilization algorithm, with dynamic thresholding. It brings two stabilization modes:
     * Default: Already better than in previous versions
