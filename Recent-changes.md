@@ -1,4 +1,5 @@
 * 1st March 2025 - AfterScan version 1.20.02
+  * All recent changes merged to master branch
   * Add anonymous usage counter (only anonymous hash + version sent to server).
 * 24rd February 2025 - AfterScan version 1.20.01
   * Move up threshold controls in FrameSync Viewer to show thy should be used in preference.
