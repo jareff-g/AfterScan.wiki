@@ -20,7 +20,7 @@
     * **Crop**: Enables cropping to be done.
     * **4:3**: Enforce 4:3 aspect ratio when drawing the crop area rectangle
     * **16:9**: Enforce 16:9 aspect ratio when drawing the crop area rectangle
-  * **Denoise**: Performs cleanup of each frame by using the fastNlMeansDenoisingColored method in OpenCV. This option will cause encoding to be slower.
+  * **Denoise**: Performs cleanup of each frame by using the fastNlMeansDenoisingColored method in OpenCV when encoding the frames, and will add video filter 'hqdn3d' when generating video with ffmpeg (hqdn3d paremeter = 8:6:4:3). This option will cause encoding to be slower.
   * **Sharpen**: Performs gaussian sharpening on the output images. Code taken from cpixip on Kinograph forum ([here](https://forums.kinograph.cc/t/in-defense-of-hdr-and-4k-8mm-super8/2026/24))
   * **GC**: Performs gamma correction on th eframes. Possible values are:
     * **0.1–0.9**: Strong brightening (e.g., fixing underexposed images).
