@@ -1,3 +1,16 @@
+* 3rd March 2025 - AfterScan version 1.20.05
+  * Fix several bugs in stabilization code
+  * Add template detected rectangle in BW image in FrameSync Editor popup
+  * Scale default  templates to image resolution
+  * Update scales in template list when loading new source folder
+  * Bugfix: Perform fake fill also when saving corrected frames
+  * Prevent negative gamma correction values
+  * OpenCV temporalDenoising added (but does not work in Ubuntu). Default to fastNlMeansDenoisingColored otherwise
+  * Add denoise filter hqdn3d in FFmpeg (when denoise selected)
+  * In FrameSync Editor, select previous/next frame with deviation bigger than 5 pixels when pressing Ctrl-PgUp/PgDn
+  * Adjust left stripe depending on usage (20% for display, 30% for search)
+  * Add new R8 template (bottom hole only)
+  * Add validation of template files to make sure they are the expected ones
 * 1st March 2025 - AfterScan version 1.20.02
   * All recent changes merged to master branch
   * Add anonymous usage counter (only anonymous hash + version sent to server).
