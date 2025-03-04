@@ -1,3 +1,14 @@
+* 4th March 2025 - AfterScan 1.20.08
+  * Save json file formatted
+  * Add last check date to configuration
+  * Add Menu bar (with help links, plus joblist load/save)
+  * Adjust template code to properly handle different resolutions
+  * Modify S8 template so that it only takes lower part of hole, otherwise it will not match different zoom levels from ALT-Scann8
+  * Maintain consistent size of template samples in FrameSync Editor independently of the image resolution (and keep the reduction ratio in a global var)
+  * Fix bug in TemplateList that was causing erratic display of templat ein FrameSync Editor. Also, fix two unused functions, just in case
+  * Remove condition when calling FrameSync_Viewer_popup_update_widgets (condition is already checked inside)
+  * Draw template rectangle after reducing images in FrameSycn Editor (to avoid artifacts)
+  * Throttle frames displayed while encoding to avoid too much queuing
 * 3rd March 2025 - AfterScan version 1.20.05
   * Fix several bugs in stabilization code
   * Add template detected rectangle in BW image in FrameSync Editor popup
