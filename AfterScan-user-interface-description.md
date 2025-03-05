@@ -3,6 +3,12 @@
 <img src="https://github.com/user-attachments/assets/b5941ae7-10a0-4305-a7dc-0cbdde85bc7e" width="800" />
 </p>
 
+- **Menu bar**:
+  - **File**: Allows to save/load job lists to disk, so that it is possible to switch between different projects without having an overloaded job list
+  - **Help**: Includes links to:
+    - Reference pages in Github Wiki
+    - ALT-Scann8 Discord Server invite
+    - Opt-in for usage reporting
 - **Current Frame**: Shows the frame number being processed: 'Number' is the number as recorded in the filename, 'Index' is the sequential index of this frame set, starting at 1, 'Film Time' is the time where the current frame belongs in the film whose frames are loaded in the current source folder. Use the slider below the preview to pick a starting frame other than the first.
 - **Start Button**: Starts or stops frame processing.
 - **Exit Button**: Closes the application.
