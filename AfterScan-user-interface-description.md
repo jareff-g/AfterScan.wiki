@@ -1,9 +1,9 @@
 ### Description of the User Interface Elements
 <p align="center">
-<img src="https://github.com/user-attachments/assets/85f644c9-cb28-428e-9f58-8709ffb34c3b" width="800" />
+<img src="https://github.com/user-attachments/assets/b5941ae7-10a0-4305-a7dc-0cbdde85bc7e" width="800" />
 </p>
 
-- **Current Frame**: Shows the frame number being processed (from the filename, also displayed as 'global'). Use the slider to pick a starting frame other than the first—fine-tune with arrow keys after clicking the slider to set focus. Also displays the frame’s timestamp (film time) in the scanned film.
+- **Current Frame**: Shows the frame number being processed: 'Number' is the number as recorded in the filename, 'Index' is the sequential index of this frame set, starting at 1, 'Film Time' is the time where the current frame belongs in the film whose frames are loaded in the current source folder. Use the slider below the preview to pick a starting frame other than the first.
 - **Start Button**: Starts or stops frame processing.
 - **Exit Button**: Closes the application.
 - **Status Line**: Shows progress during frame generation or video encoding.
