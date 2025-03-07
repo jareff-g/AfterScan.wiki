@@ -1,3 +1,22 @@
+* 7th March 2025 - AfterScan 1.20.14
+  * Set frame slider below the preview image (to have more precision when trying to find a section)
+  * Fix template scale bug when starting AfterScan with a resolution different from 2028x1520 
+  * Replace R8 template by another with less height, otherwise frames shifted too much to the bottom are not stabilized
+  * Delete project bad frame files when clicking on FrameSync button
+  * Convert bad frame list file elements to dictionaries
+  * Add AfterScan logo
+  * Bugfix: Error when deleting bad aligned frames file
+  * Fix bug when encoding with FrameSyncEditor opened
+  * Fix several bug when loading/saving job lists (mainly when switching between different source folders)
+  * Added some code to help debugging FrameSync editor
+  * Fixed some bugs in FrameView editor (still some work to be done)
+  * Fixed bug in job list: Jobs with name (=video filename) longer that 25 characters were accepted, but failed to be managed. Length is extended to 50, and limited at the source (same for the Video Title)
+  * Double click on fields 'Frame Range' from and to were updated to current frame if they were empty. Now they ar ealso updated in they contain '0'
+  * Create dedicated extension for job lists ('.joblist.json')
+  * Create dedicated extension for bad frame lists ('.badframes.json')
+  * Fix issue with Gamma Correction set to zero or negative values
+  * Convert job listbox to treeview (to allow job list with columns)
+  * Fix bug in job list mode: Current settings not refreshed when adding new job
 * 4th March 2025 - AfterScan 1.20.08
   * Save json file formatted
   * Add last check date to configuration
