@@ -1,6 +1,6 @@
 ### How to use the AfterScan job list
 <p align="center">
-<img src="https://github.com/jareff-g/AfterScan/assets/98735354/68503ba5-d4f8-41a8-8e25-edf7725cb8ff" width="800" />
+<img src="https://github.com/user-attachments/assets/b4a119dd-3730-4525-acfb-3cd54fb6ea4e" width="800" />
 </p>
 
 The AfterScan job list is simple to use. Each of the four buttons perform the function they are named after:
