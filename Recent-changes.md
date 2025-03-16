@@ -1,3 +1,15 @@
+* 16th March 2025 - AfterScan 1.30
+  * Fix cropped canvas position, after fixing tkinter create_image vs itemconfig issue
+  * Fixed treeview font not set when loading lob list on startup
+  * Add more fields to job description
+  * Fix wrong double preview image displayed when switching to a different job
+  * Fix incorrect usage of create_image, replace by itemconfig. Fix issues derived from this change.
+  * Correct canvas size
+  * Harmonize fonts for small mode (-1)
+  * Change name of 'stabilization shift' to 'compensation'
+  * Update preview with filters (denoise, sharpen, gamma correction) when changing values
+  * Stabilize compensation, added to compensate for films not vertically symmetrically aligned
+  * Add some items to job description
 * 7th March 2025 - AfterScan 1.20.14
   * Set frame slider below the preview image (to have more precision when trying to find a section)
   * Fix template scale bug when starting AfterScan with a resolution different from 2028x1520 
