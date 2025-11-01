@@ -1,3 +1,4 @@
+* 1st November 2025 - AfterScan 1.30.14 merged to master
 * 16th March 2025 - AfterScan 1.30
   * Fix cropped canvas position, after fixing tkinter create_image vs itemconfig issue
   * Fixed treeview font not set when loading lob list on startup
