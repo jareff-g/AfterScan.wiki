@@ -1,3 +1,6 @@
+* 10th November 2025: AfterScan 1.30.16 - Fix several bugs affecting resolutions other than 2028 × 1520
+  * Fix bugs affecting resolutions other than 2028 × 1520
+  * Add new option in settings to allow set a specific template area (to search templates, and define custom templates), as a percentage of total frame width).
 * 1st November 2025 - AfterScan 1.30.14 merged to master
 * 16th March 2025 - AfterScan 1.30
   * Fix cropped canvas position, after fixing tkinter create_image vs itemconfig issue
