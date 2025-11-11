@@ -1,3 +1,11 @@
+* 11th November 2026: AfterScan 1.30.17 - Bug fixes
+  * Display hourglass cursor when loading project (not perfect, but better than nothing)
+  * Avoid UI updates while it is not fully initialized
+  * Fix bug in get_target_position: Gap of 30 pixels was not proportional to image width
+  * Prevent multiple updates when moving the slider (only refresh when mouse button released, or key pressed)
+  * Rename 'Compensation' label to 'Offset X/Y'. Also correct tool tips in associated spin boxes.
+  * Fix bug in FrameSync Editor: When High sensitivity detection enabled, frames with Quality threshold >= 0.9 were wrongly categorized as misaligned, due to operator priority (parenthesis added)
+  * For misaligned frame detection, only the match index was used (when match was too bad). Now we add also frames for which the calculated displacement differs too much from the average one.
 * 10th November 2025: AfterScan 1.30.16 - Fix several bugs affecting resolutions other than 2028 × 1520
   * Fix bugs affecting resolutions other than 2028 × 1520 (custom templates not working properly)
   * Add new option in settings to allow set a specific template area (to search templates, and define custom templates), as a percentage of total frame width).
