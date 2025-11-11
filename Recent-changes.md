@@ -1,3 +1,5 @@
+* 11th November 2026: AfterScan 1.30.18 - Bug fix
+  * Fix match_template function: When High-accuracy alignment was not selected, match was too loose, causing misalignments in some cases."
 * 11th November 2026: AfterScan 1.30.17 - Bug fixes
   * Display hourglass cursor when loading project (not perfect, but better than nothing)
   * Avoid UI updates while it is not fully initialized
