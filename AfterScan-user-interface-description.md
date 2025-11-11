@@ -1,6 +1,6 @@
 ### Description of the User Interface Elements
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b5941ae7-10a0-4305-a7dc-0cbdde85bc7e" width="800" />
+<img src="https://github.com/user-attachments/assets/cf480d59-f305-424d-9822-043128217b89" width="800" />
 </p>
 
 - **Menu bar**:
@@ -23,6 +23,7 @@
   - **Define Custom Template**: Create a user-defined stabilization template if default S8/R8 templates fail—strongly recommended for tricky films.
   - **Low Contrast Helper**: Boosts low-contrast frames during custom template creation and stabilization—prevents all-black templates.
   - **Stabilize**: Aligns frames using sprocket holes. T-Scann 8’s friction-based film drag (unlike sprocket-pulled scanners) requires this to smooth out jitter in videos.
+  - **Offset X/Y**: Allows to move right/left (first value) and up/down (second value) the captured frame, after stabilization. This is useful to tune imag eposition when hole(s) are not centered with respect to the image.
   - **Define Crop Area**: Set the frame area to save—cuts out unwanted parts (e.g., sprocket holes, border dirt). Check **4:3** or **16:9** on the right to lock the aspect ratio.
     - **Crop**: Enables cropping.
     - **4:3**: Forces a 4:3 crop rectangle.
@@ -47,10 +48,21 @@
   - **FPS**: Sets frames per second (e.g., 18 for Super 8).
   - **Video Generation Quality**: Chooses speed vs. quality—maps to FFmpeg options (default: medium).
   - **Resolution**: Defines video resolution.
-  - **Custom FFmpeg Path**: Specifies FFmpeg location if not in system path.
 
 - **Expert Options**:
   - **FrameSync Viewer**: Opens a popup to monitor/edit stabilization—details [here](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer).
+
+- **Settings**: Opens the settings popup:
+<p align="left">
+<img src="https://github.com/user-attachments/assets/e4ae1685-e1c8-4c7d-ae8c-3c99ae03ba83" width="300" />
+</p>
+
+  - 
+    - **Custom FFmpeg Path**: Specifies FFmpeg location if not in system path.
+    - **FFmpeg hqdn3d parameter**: Values used when invoking FFmpeg hqdn3d denoise function
+    - **Add soundtrack to video**: Adds legacy projector sound as soundtrack of generated video (just for the memories...)
+    - **Enable popups**: Displays the rectangle selection (custom template and crop definition) in a popup window, instead of main window
+    - **Left stripe width %**: Left fraction (%) of the frame to be used as template work area (both to define custom templates, and to search for templates at runtime).
 
 - **Job List**: Batch-process multiple films unattended:
   - **Add Job**: Adds current settings to the list.
