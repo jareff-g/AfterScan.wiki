@@ -1,3 +1,8 @@
+* 14th November 2026: AfterScan 1.30.20
+  * Set hourglass cursor on startup while display is arranged
+  * Source folder entry was not refreshed when running in batch mode (although it was correctly taken as source)
+* 12th November 2026: AfterScan 1.30.19
+  * Bugfix: Displayed frame was not updated when loading a new source folder
 * 11th November 2026: AfterScan 1.30.18 - Bug fix
   * Fix match_template function: When High-accuracy alignment was not selected, match was too loose, causing misalignments in some cases."
 * 11th November 2026: AfterScan 1.30.17 - Bug fixes
