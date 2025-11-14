@@ -16,7 +16,7 @@ Also, since there will always be a few borderline cases that AfterScan will not 
 
 2. To define the 'template area', where template will be searched, click on 'Settings' and enter in 'Left stripe width %' the section on the left of the screen where template will be searched for. It is important to keep this area as small as possible, to avoid noise from clear areas in the image, and as well to optimize processing speed. Default value is 25%, bu tin this particulas case 15% should be enough:
 <p align="center">
-<img src="https://github.com/user-attachments/assets/dfcaab87-65a8-4bc5-96af-25bb37c35b79" width="300" />
+<img src="https://github.com/user-attachments/assets/2755cc44-7d0a-4d26-8947-19bee362123c" width="300" />
 </p>
 
 3. Click on the 'Define custom template' button
