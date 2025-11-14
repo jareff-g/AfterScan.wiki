@@ -1,13 +1,12 @@
 ### Stabilization method used by AfterScan
-In order to have all frames aligned so that a steady video can be generated from them, Afterscan shifts each frame so that the hole (holes, in case of Regular 8) falls in the same location. This is achieved via OpenCV template matching feature, using a default template for each film, Super 8 and Regular 8, which can be selected using the ad-hoc radio buttons:
+In order to have all frames aligned so that a steady video can be generated from them, Afterscan shifts each frame so that the sprocket hole (holes, in case of Regular 8) falls in the same location. This is achieved via OpenCV template matching feature, using a default template for each film, Super 8 and Regular 8, which can be selected using the ad-hoc radio buttons:
 <p align="center">
 <img src="https://user-images.githubusercontent.com/98735354/202651265-446dbd16-0fc7-4eec-a59a-04045687afc3.png" width="400" />
 </p>
 
 However, due to the different circumstances of each capture, it can happen that the default templates do not work well in certain cases. To cover that case, AfterScan allows to create a customized template for each project, based in the actual scanned frames. 
 
-## Update 23rd Feb 2025
-As of AfterScan version 1.20, integrated templates for 8mm and Super 8 work pretty decently, so **using custom templates is no longer the recommended option**. Also in that version a lot of work has been done in the stabilization area, making it much stronger than in previous versions. But since there will be always a few borderline cases that AfterScan will not be able to handle (frames with extreme over-exposition is usually the case), an integrated tool (FrameSync Viewer) has been added to allow manually editing them. You can see the details [here](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer).
+Also, since there will always be a few borderline cases that AfterScan will not be able to handle (frames with extreme over-exposition is usually the case), an integrated tool (FrameSync Viewer) has been added to allow manually editing them. You can see the details [here](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer). Real time pattern matching i salso displayed by this tool, in case you are interested.
 
 ### How to define a custom template
 1. In AfterScan, select a clean frame: Holes clearly visible, containing entire film frame:
