@@ -6,27 +6,30 @@ In order to have all frames aligned so that a steady video can be generated from
 
 However, due to the different circumstances of each capture, it can happen that the default templates do not work well in certain cases. To cover that case, AfterScan allows to create a customized template for each project, based in the actual scanned frames. 
 
-Also, since there will always be a few borderline cases that AfterScan will not be able to handle (frames with extreme over-exposition is usually the case), an integrated tool (FrameSync Viewer) has been added to allow manually editing them. You can see the details [here](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer). Real time pattern matching i salso displayed by this tool, in case you are interested.
+Also, since there will always be a few borderline cases that AfterScan will not be able to handle (frames with extreme over-exposition is usually the case), an integrated tool (FrameSync Viewer) has been added to allow manually editing them. You can see the details [here](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer). Real time pattern matching is also displayed by this tool, in case you are interested.
 
 ### How to define a custom template
-1. In AfterScan, select a clean frame: Holes clearly visible, containing entire film frame:
+1. In AfterScan, select a clean frame: Holes clearly visible, containing entire film frame (the white film leader is usually a good place to do this):
 <p align="center">
-<img src="https://user-images.githubusercontent.com/98735354/202642174-1225d036-8f6e-4f8d-be05-6774bf892ef3.jpg" width="400" />
+<img src="https://github.com/user-attachments/assets/5ceec1ad-65c2-44ad-a140-79ff890cd1de" width="400" />
 </p>
 
-2. Click on the 'Define custom hole template' button
-3. In the pop-up window that appears, select a rectangle where the top and bottom are aligned with the film frame. Right side should include the right side of the holes, plus a margin of a 10/20 pixels, left side should leave a similar margin from the left side of the image:
+2. To define the 'template area', where template will be searched, click on 'Settings' and enter in 'Left stripe width %' the section on the left of the screen where template will be searched for. It is important to keep this area as small as possible, to avoid noise from clear areas in the image, and as well to optimize processing speed. Default value is 25%, bu tin this particulas case 15% should be enough:
 <p align="center">
-<img src="https://user-images.githubusercontent.com/98735354/202644350-85845568-1117-46a5-8766-1c945bceca33.png" height="300" />
+<img src="https://github.com/user-attachments/assets/dfcaab87-65a8-4bc5-96af-25bb37c35b79" width="300" />
 </p>
 
-   - Detail of selection starting at frame edge:  <img align="center" src="https://user-images.githubusercontent.com/98735354/204122142-32f31343-53c4-4c53-aeb8-5347f9a92566.png" height="300" />
+3. Click on the 'Define custom template' button
 
-4. Once you are happy with the selection, press the enter key: The generated template will be displayed. If it looks good (all black except the hole, or holes, in white), close the template image window by pressing any key; You can now proceed to crop the image. Otherwise (all image is black or white, or holes are not clearly visible), you can try again (after dismissing the template image by pressing any key) modifying the value of the stabilization threshold
+4. The template search area, as just defined in the settings, will be highlighted in black and white, to allow us determining if the frame is adequate to select a clean template (no white areas except for the sprocket holes). If it is, you can draw a rectangle (using the mouse) selecting the sprocket hole (or holes for regular 8). In some cases selecting a fragment of the hole (top or bottom corner) might work better:
+<p align="center">
+<img src="https://github.com/user-attachments/assets/409be90b-a5cc-4503-9dfe-488aca91d31f" height="300" />
+</p>
 
-  - Good template: <img align="center" src="https://user-images.githubusercontent.com/98735354/202645509-c9f7325d-8daf-4cf5-9d99-7292fcce235c.png" height="200" />
-
-   - Bad templates: <img align="center" src="https://user-images.githubusercontent.com/98735354/202645850-8d9e47c3-c6e3-4e9c-ad52-ea9450c13ba0.png" height="200" /> <img align="center" src="https://user-images.githubusercontent.com/98735354/202646088-f886538f-49c3-49f6-a920-bc26106a748b.png" height="200" /> <img align="center" src="https://user-images.githubusercontent.com/98735354/202647360-ca87a430-95d4-49dd-946b-8395079b1368.png" height="200" />
+5. Once you are happy with the selection, press the enter key: The selected template will be saved to be used to stabilize the frames in this film. If your film does not have a white leader, select a frame with goot contrast. Otherwise you might end up with a template that will not allow aftr scan to perform the stabilization task. This is an example of a bad choice for a template:
+<p align="center">
+<img src="https://github.com/user-attachments/assets/735cfbd0-ff17-4502-94ce-8685c7345c60" height="300" />
+</p>
 
 ### How to troubleshoot a custom template
 By enabling the 'Display template troubleshooting info' in the 'Extra options' area in the bottom right of AfterScan, a popup window will appear displaying some template-related technical info, as well as the template being used and the image fragment where the template has been detected:
