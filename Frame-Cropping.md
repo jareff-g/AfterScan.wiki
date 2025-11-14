@@ -7,7 +7,7 @@
 
 3. Select a rectangle containing the part of the frame that you want to appear in the resulting film (or output frames if film option is not selected). Even if the stabilized frames should all be aligned, it is advised to leave some margin to cater for frames that have been captured out of bounds (i.e. offset too big as to be properly stabilized)
 <p align="center">
-<img align="center" src="https://user-images.githubusercontent.com/98735354/202653942-3b1523eb-946f-4d68-9ec9-0206cecd7f6e.png" width="500" />
+<img align="center" src="https://github.com/user-attachments/assets/ffd584cf-a983-436d-8767-a52b873c5543" width="500" />
 </p>
 4. Once you are OK with the selection, press the Enter key to confirm it. Now you can check the 'Crop' checkbox to tell AfterScan to produce cropped frames
 <p align="center">
