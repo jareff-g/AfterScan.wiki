@@ -32,19 +32,7 @@ Also, since there will always be a few borderline cases that AfterScan will not 
 </p>
 
 ### How to troubleshoot a custom template
-By enabling the 'Display template troubleshooting info' in the 'Extra options' area in the bottom right of AfterScan, a popup window will appear displaying some template-related technical info, as well as the template being used and the image fragment where the template has been detected:
-
+In order to determine if the custom template you just defined works properly or not, you can enable '[FrameSync Editor](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer)' while launching a test run. Ideally, the 'Misaligned frames' counter should stay to zero, however in real word conditions having no more that 2% should be fine.
 <p align="center">
-<img src="https://github.com/jareff-g/AfterScan/assets/98735354/523bff5e-7f13-48f1-bcc9-46db8011403c" height="400" />
+<img src="https://github.com/user-attachments/assets/9020a89f-8a3e-437f-9927-52e9e6d21697" height="500" />
 </p>
-
-Also, in the preview image of the current frame, the area where AfterScan searched for the template is highlighted in white, and the detected template in green. 
-
-<p align="center">
-<img src="https://github.com/jareff-g/AfterScan/assets/98735354/dc90ca05-e2b0-4d4f-b441-5e7e744873a1" height="400" />
-</p>
-
-With this option activated while you perform a test run of the encoding you can have a better idea of the efficiency of the custom template you have defined.
-
-
-
