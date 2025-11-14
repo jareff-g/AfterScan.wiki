@@ -26,7 +26,7 @@ Also, since there will always be a few borderline cases that AfterScan will not 
 <img src="https://github.com/user-attachments/assets/409be90b-a5cc-4503-9dfe-488aca91d31f" height="300" />
 </p>
 
-5. Once you are happy with the selection, press the enter key: The selected template will be saved to be used to stabilize the frames in this film. If your film does not have a white leader, select a frame with goot contrast. Otherwise you might end up with a template that will not allow aftr scan to perform the stabilization task. This is an example of a bad choice for a template:
+5. Once you are happy with the selection, press the enter key: The selected template will be saved to be used to stabilize the frames in this film. If your film does not have a white leader, select a frame with good contrast. Otherwise you might end up with a template that will not allow aftr scan to perform the stabilization task. This is an example of a bad choice for a template:
 <p align="center">
 <img src="https://github.com/user-attachments/assets/735cfbd0-ff17-4502-94ce-8685c7345c60" height="300" />
 </p>
