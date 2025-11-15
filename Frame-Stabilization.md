@@ -26,10 +26,12 @@ Also, since there will always be a few borderline cases that AfterScan will not 
 <img src="https://github.com/user-attachments/assets/409be90b-a5cc-4503-9dfe-488aca91d31f" height="300" />
 </p>
 
-5. Once you are happy with the selection, press the enter key: The selected template will be saved to be used to stabilize the frames in this film. If your film does not have a white leader, select a frame with good contrast. Otherwise you might end up with a template that will not allow aftr scan to perform the stabilization task. This is an example of a bad choice for a template:
+5. When you are happy with the selection, press the enter key: The selected template will be saved to be used to stabilize the frames in this film. If your film does not have a white leader, select a frame with good contrast. Otherwise you might end up with a template that will not allow after scan to perform the stabilization task. This is an example of a bad choice for a template:
 <p align="center">
 <img src="https://github.com/user-attachments/assets/735cfbd0-ff17-4502-94ce-8685c7345c60" height="300" />
 </p>
+
+6. Once the custom template is defined, you can proceed to define the [cropping rectangle](https://github.com/jareff-g/AfterScan/wiki/Frame-Cropping).
 
 ### How to troubleshoot a custom template
 In order to determine if the custom template you just defined works properly or not, you can enable '[FrameSync Editor](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer)' while launching a test run. Ideally, the 'Misaligned frames' counter should stay to zero, however in real word conditions having no more that 2% should be fine.
