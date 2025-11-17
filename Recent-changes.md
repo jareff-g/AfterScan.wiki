@@ -1,3 +1,14 @@
+* 16th November 2026: AfterScan 1.30.21 - Bug fixes and template handling improvements
+  * Rename some variables and functions:
+    * LeftStripeWidth to UserDefinedLeftStripeWidthProportion
+    * set_hole_search_area to define_template_search_area
+    * load_image to load_image_for_rectangle_definition
+  * Factorize dimension adjustments code in adjust_dimensions_based_on_frame (so that it is performed after both frames and template have been loaded)
+  * Fix exception in delete_current_bad_frame_info due to unused parameter
+  * Add parameter (calculated) to get_image_left_stripe so that left stripe is returned based on user defined proportion, or calculated width based on template
+  * Call define_template_search_area after defining custom template
+  * Properly update framesync editor when loading a project with a different resolution 
+  * Make FrameSync viewer size homogeneous independently of frame resolution
 * 14th November 2026: AfterScan 1.30.20
   * Set hourglass cursor on startup while display is arranged
   * Source folder entry was not refreshed when running in batch mode (although it was correctly taken as source)
