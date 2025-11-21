@@ -1,3 +1,17 @@
+
+
+* 21st November 2026: AfterScan 1.30.23: Improve stabilization in extreme cases
+  * Reduce threshold step from 20 to 5 while finding best template match while encoding
+  * In match_template, stop trying more threshold values only if best_match_level is >= 0.99 (vs 0.85 before)
+  * Add protection to prevent stabilize_image to be perform operations when not enabled
+  * Allow discarding too big stabilizations also when navigating in AfterScan (conversion loop not running)
+  * If calculate_frame_displacement_with_templates returns match_level=0, do not fall back to calculate_frame_displacement_simple
+  * Reduce ratio to consider 'too big' a vertical shift from 15 to 10% of the total height
+  * Change color of detected template boxes in FrameSync Editor to green, yellow and red
+  * Factorize code to detect when calculated frame displacement is too much (sanitize_displacement)
+* 16th November 2026: AfterScan 1.30.22: Fix some mem leaks when updating canvases
+  * Destroy canvases when closing FrameView Editor 
+  * Delete images before updating them in FrameView and other canvases
 * 16th November 2026: AfterScan 1.30.21 - Bug fixes and template handling improvements
   * Rename some variables and functions:
     * LeftStripeWidth to UserDefinedLeftStripeWidthProportion
