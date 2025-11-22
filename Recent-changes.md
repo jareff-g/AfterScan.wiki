@@ -1,6 +1,6 @@
-
-
-* 21st November 2026: AfterScan 1.30.23: Improve stabilization in extreme cases
+* 22nd November 2025: AfterScan 1.30.24
+  * Fix issues when no files exist in source folder, or source folder does not exist
+* 21st November 2025: AfterScan 1.30.23: Improve stabilization in extreme cases
   * Reduce threshold step from 20 to 5 while finding best template match while encoding
   * In match_template, stop trying more threshold values only if best_match_level is >= 0.99 (vs 0.85 before)
   * Add protection to prevent stabilize_image to be perform operations when not enabled
@@ -9,10 +9,10 @@
   * Reduce ratio to consider 'too big' a vertical shift from 15 to 10% of the total height
   * Change color of detected template boxes in FrameSync Editor to green, yellow and red
   * Factorize code to detect when calculated frame displacement is too much (sanitize_displacement)
-* 16th November 2026: AfterScan 1.30.22: Fix some mem leaks when updating canvases
+* 16th November 2025: AfterScan 1.30.22: Fix some mem leaks when updating canvases
   * Destroy canvases when closing FrameView Editor 
   * Delete images before updating them in FrameView and other canvases
-* 16th November 2026: AfterScan 1.30.21 - Bug fixes and template handling improvements
+* 16th November 2025: AfterScan 1.30.21 - Bug fixes and template handling improvements
   * Rename some variables and functions:
     * LeftStripeWidth to UserDefinedLeftStripeWidthProportion
     * set_hole_search_area to define_template_search_area
@@ -23,14 +23,14 @@
   * Call define_template_search_area after defining custom template
   * Properly update framesync editor when loading a project with a different resolution 
   * Make FrameSync viewer size homogeneous independently of frame resolution
-* 14th November 2026: AfterScan 1.30.20
+* 14th November 2025: AfterScan 1.30.20
   * Set hourglass cursor on startup while display is arranged
   * Source folder entry was not refreshed when running in batch mode (although it was correctly taken as source)
-* 12th November 2026: AfterScan 1.30.19
+* 12th November 2025: AfterScan 1.30.19
   * Bugfix: Displayed frame was not updated when loading a new source folder
-* 11th November 2026: AfterScan 1.30.18 - Bug fix
+* 11th November 2025: AfterScan 1.30.18 - Bug fix
   * Fix match_template function: When High-accuracy alignment was not selected, match was too loose, causing misalignments in some cases."
-* 11th November 2026: AfterScan 1.30.17 - Bug fixes
+* 11th November 2025: AfterScan 1.30.17 - Bug fixes
   * Display hourglass cursor when loading project (not perfect, but better than nothing)
   * Avoid UI updates while it is not fully initialized
   * Fix bug in get_target_position: Gap of 30 pixels was not proportional to image width
