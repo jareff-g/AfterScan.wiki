@@ -1,3 +1,5 @@
+* 22nd November 2025: AfterScan 1.30.25
+  * Add button to video generated popup to allow start video playback automatically after generation. Also a button in the main UI for the same purpose.
 * 22nd November 2025: AfterScan 1.30.24
   * Fix issues when no files exist in source folder, or source folder does not exist
 * 21st November 2025: AfterScan 1.30.23: Improve stabilization in extreme cases
