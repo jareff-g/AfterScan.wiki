@@ -9,7 +9,7 @@
 #### Wiki contents
 1. [General project description](https://github.com/jareff-g/AfterScan/wiki/AfterScan:-8mm,-Super-8-film-post-scan-utility)
 2. [Description of AfterScan user interface](https://github.com/jareff-g/AfterScan/wiki/AfterScan-user-interface-description)
-3. [FrameSync Viewer](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Viewer)
+3. [FrameSync Editor](https://github.com/jareff-g/AfterScan/wiki/FrameSync-Editor)
 4. [Frame stabilization](https://github.com/jareff-g/AfterScan/wiki/Frame-Stabilization)
 5. [Frame cropping](https://github.com/jareff-g/AfterScan/wiki/Frame-Cropping)
 6. [Job list, how to handle](https://github.com/jareff-g/AfterScan/wiki/AfterScan-Job-list)
