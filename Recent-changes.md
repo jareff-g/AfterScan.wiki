@@ -1,5 +1,5 @@
 * 26th November 2025: Cleanup branch
-  * Something I wanted to do since a while, but never found the moment to get started: Perform a cleanup of AfterScan code. Let's see what it gives. I'll try to commit only code in working state, but it might not always be the case, so use at your own risk (it might trash configuration or other files used by AfterScan)
+  * Something I wanted to do since a while, but never found the moment to get started: Perform a cleanup of AfterScan code. Let's see what it gives. This will take a while, so I'll commit code not necessary tested, so use at your own risk (it might trash configuration or other files used by AfterScan)
 * 22nd November 2025: AfterScan 1.30.25
   * Add button to video generated popup to allow start video playback automatically after generation. Also a button in the main UI for the same purpose.
 * 22nd November 2025: AfterScan 1.30.24
