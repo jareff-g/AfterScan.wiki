@@ -1,3 +1,5 @@
+* 7th December 2025: AfterScan Refactoring
+  * Development on the "Cleanup" branch encountered significant architectural roadblocks and has been officially sunsetted. All active development efforts are now focused on the "Refactoring" branch, which is dedicated to successfully converting AfterScan into a robust, object-oriented codebase. This process is inherently challenging, but I am hopeful that this attempt will succeed in establishing a stable foundation for the project.
 * 26th November 2025: Cleanup branch
   * Something I wanted to do since a while, but never found the moment to get started: Perform a cleanup of AfterScan code. Let's see what it gives. This will take a while, so I'll commit code not necessary tested, so use at your own risk (it might trash configuration or other files used by AfterScan)
 * 22nd November 2025: AfterScan 1.30.25
