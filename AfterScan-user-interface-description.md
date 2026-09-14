@@ -1,8 +1,7 @@
 ### Description of the User Interface Elements
 <p align="center">
-<img src="https://github.com/user-attachments/assets/cf480d59-f305-424d-9822-043128217b89" width="800" />
+<img src="https://github.com/user-attachments/assets/536222aa-314a-42a3-be95-549c82d5ecd8" width="800" />
 </p>
-
 - **Menu bar**:
   - **File**: Allows to save/load job lists to disk, so that it is possible to switch between different projects without having an overloaded job list
   - **Help**: Includes links to:
