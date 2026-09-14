@@ -47,6 +47,7 @@
   - **Video Title**: Adds a title sequence (text over a random, half-speed clip) if filled.
   - **FPS**: Sets frames per second (e.g., 18 for Super 8).
   - **Video Generation Quality**: Chooses speed vs. quality—maps to FFmpeg options (default: medium).
+  - **Use GPU**: Enables hardware-accelerated video rendering via FFmpeg for up to 70% faster exports, automatically selecting your GPU (VA-API, NVENC, AMF, or VideoToolbox) with CPU fallback.
   - **Resolution**: Defines video resolution.
 
 - **Expert Options**:
