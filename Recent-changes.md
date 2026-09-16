@@ -1,3 +1,9 @@
+* 14th September 2026: AfterScan 1.31.00 - Added code to support FFmpeg hardware acceleration
+  * Add multi-platform GPU hardware encoding & restructure project
+  * Implement cross-platform FFmpeg GPU hardware acceleration (VAAPI, NVENC, AMF, VideoToolbox) with automatic fallback to libx264.
+  * Map UI quality settings (Best, Medium, Fast) dynamically to hardware encoder parameter specs (-qp, -cq, -quality).
+  * Reorganize repository structure by introducing tools/ for developer scripts and tests/ for unit test modules.
+  * Update .gitignore to prevent local configuration and runtime JSON clutter.
 * 7th December 2025: Work in Progress - AfterScan Refactoring
   * Development on the "Cleanup" branch encountered significant architectural roadblocks and has been officially sunsetted. All active development efforts are now focused on the "Refactoring" branch, which is dedicated to successfully converting AfterScan into a robust, object-oriented codebase. This process is inherently challenging, but I am hopeful that this attempt will succeed in establishing a stable foundation for the project.
 * 26th November 2025: Cleanup branch
